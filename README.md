@@ -49,7 +49,7 @@ Lần huấn luyện lại sử dụng dữ liệu tích lũy từ data_v1.csv v
 - Thực hành thử nghiệm các thành phần dịch vụ để hiểu cơ chế hoạt động.
 - Thiết kế kiến trúc, luồng dữ liệu và vẽ sơ đồ hệ thống (bản đề xuất).
 - Kiểm tra quyền truy cập, ngân sách và Service Quotas trên AWS Learner Lab.
-- Thiết lập nền tảng AWS: Region, VPC, IAM LabRole, S3 Bucket và Project/Owner Tags.
+- Thiết lập nền tảng AWS: Region, IAM LabRole, S3 Bucket và Project/Owner Tags.
 - Khởi tạo Git Repository, tổng hợp báo cáo, bằng chứng và Worklog tuần 1.
 
 **Kết quả cần đạt:**
