@@ -1,0 +1,21 @@
+Customer ID,Age,Gender,Item Purchased,Category,Purchase Amount (USD),Location,Size,Color,Season,Review Rating,Subscription Status,Payment Method,Shipping Type,Discount Applied,Promo Code Used,Previous Purchases,Preferred Payment Method,Frequency of Purchases
+3901,29,Male,Dress,Clothing,21,Delaware,L,Red,Summer,3.7,No,Venmo,Express,No,No,11,PayPal,Fortnightly
+3902,70,Male,Hoodie,Clothing,68,Washington,XL,Pink,Spring,4.6,No,Credit Card,Free Shipping,Yes,Yes,33,PayPal,Quarterly
+3903,47,Female,Pants,Clothing,39,Vermont,S,Indigo,Fall,2.8,No,Credit Card,2-Day Shipping,No,No,35,Cash,Monthly
+3904,64,Female,Coat,Outerwear,30,New Jersey,L,Teal,Spring,4.1,No,Cash,Express,No,No,15,Venmo,Annually
+3905,53,Male,Socks,Clothing,94,Montana,L,Cyan,Spring,3.9,No,Cash,Store Pickup,No,No,37,Debit Card,Every 3 Months
+3906,27,Female,Backpack,Accessories,78,South Dakota,L,Lavender,Summer,4.1,No,Cash,Express,No,No,40,Debit Card,Every 3 Months
+3907,66,Male,Skirt,Clothing,91,Massachusetts,L,Peach,Winter,3.6,No,PayPal,2-Day Shipping,Yes,Yes,33,Bank Transfer,Quarterly
+3908,36,Male,Jeans,Clothing,46,Indiana,S,Cyan,Summer,2.8,Yes,Debit Card,Store Pickup,Yes,Yes,11,PayPal,Weekly
+3909,39,Male,Jeans,Clothing,25,Vermont,L,Turquoise,Winter,4.6,Yes,Credit Card,Free Shipping,Yes,Yes,26,PayPal,Weekly
+3910,19,Male,Jewelry,Accessories,49,Louisiana,XL,Indigo,Spring,4.4,Yes,Debit Card,Standard,Yes,Yes,21,Venmo,Quarterly
+3911,51,Female,Sunglasses,Accessories,98,Georgia,L,Green,Fall,3.6,No,PayPal,Free Shipping,No,No,5,Credit Card,Annually
+3912,38,Female,Jacket,Outerwear,96,North Dakota,L,Brown,Fall,4.6,No,Credit Card,Standard,No,No,8,Debit Card,Quarterly
+3913,33,Female,Boots,Footwear,67,Utah,L,Yellow,Winter,3.6,No,PayPal,Express,No,No,33,Credit Card,Fortnightly
+3914,31,Male,Socks,Clothing,78,Maine,L,Yellow,Fall,2.7,Yes,Cash,Standard,Yes,Yes,20,Venmo,Fortnightly
+3915,32,Female,Shirt,Clothing,97,Nebraska,M,Pink,Spring,3.9,No,Cash,Free Shipping,No,No,40,Cash,Weekly
+3916,50,Female,Jacket,Outerwear,93,Hawaii,M,Lavender,Spring,3.0,No,PayPal,Store Pickup,No,No,39,Bank Transfer,Every 3 Months
+3917,46,Male,Coat,Outerwear,34,Connecticut,L,Gray,Winter,4.4,Yes,PayPal,Store Pickup,Yes,Yes,50,Debit Card,Monthly
+3918,62,Male,Shorts,Clothing,87,Indiana,M,Cyan,Fall,2.9,No,Venmo,Standard,No,No,33,Cash,Monthly
+3919,65,Male,Shorts,Clothing,23,Missouri,M,Magenta,Fall,4.4,No,Bank Transfer,Standard,No,No,41,Debit Card,Weekly
+3920,53,Female,Blouse,Clothing,78,Arizona,L,Brown,Summer,2.7,No,Debit Card,Store Pickup,No,No,45,Credit Card,Every 3 Months
