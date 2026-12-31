@@ -1,0 +1,38 @@
+Thu Dec 31 04:03:58 PM UTC 2026
+Account: 339712951007 | Region: us-east-1
+Model package: arn:aws:sagemaker:us-east-1:339712951007:model-package/BasicMLOpsModelGroup/1
+{
+    "Version": 1,
+    "Created": "2026-12-17T17:50:23.211000+00:00",
+    "Status": "Completed",
+    "Approval": "PendingManualApproval",
+    "Evaluation": "s3://basic-mlops-339712951007/evaluation/pipeline/2r1bpiwb2po3/evaluation.json"
+}
+Model package: arn:aws:sagemaker:us-east-1:339712951007:model-package/BasicMLOpsModelGroup/2
+{
+    "Version": 2,
+    "Created": "2026-12-24T16:32:50.936000+00:00",
+    "Status": "Completed",
+    "Approval": "PendingManualApproval",
+    "Evaluation": "s3://basic-mlops-339712951007/evaluation/pipeline/zuo0umy6ss29/evaluation.json"
+}
+PASS: CSV schema consistent
+v1=2320 v2=995 combined=3315 unique=3315 test=585
+Data growth: 42.8879%
+PASS: no duplicate/conflicting training records
+PASS: test IDs independent
+PASS: evaluation-v1.json: correct test count
+PASS: evaluation-v1.json: RMSE squared equals MSE
+PASS: evaluation-v1.json: R2 consistent with CSV test target variance
+PASS: evaluation-v2.json: correct test count
+PASS: evaluation-v2.json: RMSE squared equals MSE
+PASS: evaluation-v2.json: R2 consistent with CSV test target variance
+Metric                 Version 1     Version 2    Difference    Decrease %
+mse                   568.481259    561.662797     -6.818462        1.1994
+rmse                   23.842845     23.699426     -0.143419        0.6015
+mae                    20.796407     20.737226     -0.059181        0.2846
+r2                     -0.013174     -0.001021      0.012152             -
+baseline_rmse          23.804752     23.766197     -0.038555        0.1620
+V2 baseline RMSE - model RMSE: 0.066770
+Condition: PASSED
+Local audit complete; no AWS jobs or resources changed.
