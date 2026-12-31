@@ -1,0 +1,41 @@
+Source: repository main at a16c66cbc13e8f7a80be3e659e543858cab3d8bc
+Local tests (no AWS invocation); arithmetic verified against values transcribed from Week 2/3 AWS output, not fresh S3 JSON.
+PASS: CSV schema consistent
+v1=2320 v2=995 combined=3315 unique=3315 test=585
+Data growth: 42.8879%
+PASS: no duplicate/conflicting training records
+PASS: test IDs independent
+PASS: preprocess v1: train/validation/test=[1856, 464, 585]
+PASS: preprocess combined: train/validation/test=[2652, 663, 585]
+PASS: preprocess duplicate: train/validation/test=[2652, 663, 585]
+PASS: exact duplicate removed
+PASS: preprocess rejects conflicting ID
+PASS: preprocess rejects test overlap
+PASS: thanh: S3 directory and quality threshold
+PASS: thanh: five steps including conditional RegisterModel
+PASS: thanh: processing consumes prefix
+PASS: thanh: correct RMSE condition
+PASS: phuc: S3 directory and quality threshold
+PASS: phuc: five steps including conditional RegisterModel
+PASS: phuc: processing consumes prefix
+PASS: phuc: correct RMSE condition
+PASS: Lambda ignores wrong bucket
+PASS: Lambda ignores wrong key
+mock-execution-arn
+PASS: Lambda starts pipeline (mock)
+PASS: Lambda passes cumulative prefix and event token
+PASS: reference-v1-transcribed.json: correct test count
+PASS: reference-v1-transcribed.json: RMSE squared equals MSE
+PASS: reference-v1-transcribed.json: R2 consistent with CSV test target variance
+PASS: reference-v2-transcribed.json: correct test count
+PASS: reference-v2-transcribed.json: RMSE squared equals MSE
+PASS: reference-v2-transcribed.json: R2 consistent with CSV test target variance
+Metric                 Version 1     Version 2    Difference    Decrease %
+mse                   568.481259    561.662797     -6.818462        1.1994
+rmse                   23.842845     23.699426     -0.143419        0.6015
+mae                    20.796407     20.737226     -0.059181        0.2846
+r2                     -0.013174     -0.001021      0.012152             -
+baseline_rmse          23.804752     23.766197     -0.038555        0.1620
+V2 baseline RMSE - model RMSE: 0.066770
+Condition: PASSED
+Local audit complete; no AWS jobs or resources changed.
