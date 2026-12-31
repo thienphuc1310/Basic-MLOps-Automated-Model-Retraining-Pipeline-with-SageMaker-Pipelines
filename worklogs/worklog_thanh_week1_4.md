@@ -2,9 +2,6 @@
 
 Đề tài: Basic MLOps – Automated Model Retraining Pipeline with SageMaker Pipelines.
 
-- Kho mã nguồn cá nhân tuần 1–2: https://github.com/Thanh-ltt/basic-mlops-sagemaker-pipeline
-- Kho mã nguồn nhóm: https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines
-- Phạm vi: tuần 1 đến tuần 4, tháng 12/2026. Các ngày ghi theo minh chứng hoặc khoảng thực hiện, không phải thời lượng suy ra từ commit.
 
 ## Tuần 1 (10–17/12/2026) – Nghiên cứu và thiết lập nền tảng
 
