@@ -1,0 +1,25 @@
+{
+  "source": [
+    "aws.s3"
+  ],
+  "detail-type": [
+    "Object Created"
+  ],
+  "detail": {
+    "bucket": {
+      "name": [
+        "basic-mlops"
+      ]
+    },
+    "object": {
+      "key": [
+        {
+          "prefix": "raw-data/"
+        },
+        {
+          "prefix": "raw-data/advanced/"
+        }
+      ]
+    }
+  }
+}
