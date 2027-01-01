@@ -1,0 +1,410 @@
+{
+  "Version": "2020-12-01",
+  "Metadata": {},
+  "Parameters": [
+    {
+      "Name": "InputData",
+      "Type": "String",
+      "DefaultValue": "s3://basic-mlops/raw-data/advanced/"
+    },
+    {
+      "Name": "RMSEThreshold",
+      "Type": "Float",
+      "DefaultValue": 25.0
+    }
+  ],
+  "Steps": [
+    {
+      "Name": "Processing",
+      "Type": "Processing",
+      "Arguments": {
+        "RoleArn": "arn:aws:iam::177641718542:role/LabRole",
+        "AppSpecification": {
+          "ImageUri": "683313688378.dkr.ecr.us-east-1.amazonaws.com/sagemaker-scikit-learn:1.2-1-cpu-py3",
+          "ContainerEntrypoint": [
+            "python3",
+            "/opt/ml/processing/input/code/preprocess_advanced.py"
+          ]
+        },
+        "ProcessingResources": {
+          "ClusterConfig": {
+            "InstanceCount": 1,
+            "InstanceType": "ml.m5.large",
+            "VolumeSizeInGB": 10
+          }
+        },
+        "ProcessingInputs": [
+          {
+            "InputName": "code",
+            "S3Input": {
+              "S3Uri": "s3://basic-mlops/scripts/advanced/preprocess_advanced.py",
+              "LocalPath": "/opt/ml/processing/input/code",
+              "S3DataType": "S3Prefix",
+              "S3InputMode": "File"
+            }
+          },
+          {
+            "InputName": "raw",
+            "S3Input": {
+              "S3Uri": {
+                "Get": "Parameters.InputData"
+              },
+              "LocalPath": "/opt/ml/processing/input/raw",
+              "S3DataType": "S3Prefix",
+              "S3InputMode": "File"
+            }
+          },
+          {
+            "InputName": "test-input",
+            "S3Input": {
+              "S3Uri": "s3://basic-mlops/evaluation/advanced/test.csv",
+              "LocalPath": "/opt/ml/processing/input/test",
+              "S3DataType": "S3Prefix",
+              "S3InputMode": "File"
+            }
+          }
+        ],
+        "ProcessingOutputConfig": {
+          "Outputs": [
+            {
+              "OutputName": "train",
+              "S3Output": {
+                "S3Uri": {
+                  "Std:Join": {
+                    "On": "/",
+                    "Values": [
+                      "s3://basic-mlops",
+                      "processed-data/advanced-pipeline",
+                      {
+                        "Get": "Execution.PipelineExecutionId"
+                      },
+                      "train"
+                    ]
+                  }
+                },
+                "LocalPath": "/opt/ml/processing/output/train",
+                "S3UploadMode": "EndOfJob"
+              }
+            },
+            {
+              "OutputName": "validation",
+              "S3Output": {
+                "S3Uri": {
+                  "Std:Join": {
+                    "On": "/",
+                    "Values": [
+                      "s3://basic-mlops",
+                      "processed-data/advanced-pipeline",
+                      {
+                        "Get": "Execution.PipelineExecutionId"
+                      },
+                      "validation"
+                    ]
+                  }
+                },
+                "LocalPath": "/opt/ml/processing/output/validation",
+                "S3UploadMode": "EndOfJob"
+              }
+            },
+            {
+              "OutputName": "test",
+              "S3Output": {
+                "S3Uri": {
+                  "Std:Join": {
+                    "On": "/",
+                    "Values": [
+                      "s3://basic-mlops",
+                      "processed-data/advanced-pipeline",
+                      {
+                        "Get": "Execution.PipelineExecutionId"
+                      },
+                      "test"
+                    ]
+                  }
+                },
+                "LocalPath": "/opt/ml/processing/output/test",
+                "S3UploadMode": "EndOfJob"
+              }
+            },
+            {
+              "OutputName": "encoder",
+              "S3Output": {
+                "S3Uri": {
+                  "Std:Join": {
+                    "On": "/",
+                    "Values": [
+                      "s3://basic-mlops",
+                      "processed-data/advanced-pipeline",
+                      {
+                        "Get": "Execution.PipelineExecutionId"
+                      },
+                      "encoder"
+                    ]
+                  }
+                },
+                "LocalPath": "/opt/ml/processing/output/encoder",
+                "S3UploadMode": "EndOfJob"
+              }
+            }
+          ]
+        },
+        "StoppingCondition": {
+          "MaxRuntimeInSeconds": 1800
+        }
+      }
+    },
+    {
+      "Name": "Training",
+      "Type": "Training",
+      "Arguments": {
+        "RoleArn": "arn:aws:iam::177641718542:role/LabRole",
+        "AlgorithmSpecification": {
+          "TrainingImage": "683313688378.dkr.ecr.us-east-1.amazonaws.com/sagemaker-xgboost:1.7-1",
+          "TrainingInputMode": "File"
+        },
+        "HyperParameters": {
+          "objective": "reg:squarederror",
+          "eval_metric": "rmse",
+          "num_round": "60",
+          "max_depth": "2",
+          "eta": "0.15",
+          "subsample": "0.8",
+          "colsample_bytree": "0.8",
+          "min_child_weight": "10",
+          "early_stopping_rounds": "10",
+          "seed": "42"
+        },
+        "InputDataConfig": [
+          {
+            "ChannelName": "train",
+            "ContentType": "text/csv",
+            "DataSource": {
+              "S3DataSource": {
+                "S3DataType": "S3Prefix",
+                "S3Uri": {
+                  "Get": "Steps.Processing.ProcessingOutputConfig.Outputs['train'].S3Output.S3Uri"
+                },
+                "S3DataDistributionType": "FullyReplicated"
+              }
+            }
+          },
+          {
+            "ChannelName": "validation",
+            "ContentType": "text/csv",
+            "DataSource": {
+              "S3DataSource": {
+                "S3DataType": "S3Prefix",
+                "S3Uri": {
+                  "Get": "Steps.Processing.ProcessingOutputConfig.Outputs['validation'].S3Output.S3Uri"
+                },
+                "S3DataDistributionType": "FullyReplicated"
+              }
+            }
+          }
+        ],
+        "OutputDataConfig": {
+          "S3OutputPath": {
+            "Std:Join": {
+              "On": "/",
+              "Values": [
+                "s3://basic-mlops",
+                "model-artifacts/advanced-pipeline",
+                {
+                  "Get": "Execution.PipelineExecutionId"
+                }
+              ]
+            }
+          }
+        },
+        "ResourceConfig": {
+          "InstanceType": "ml.m5.large",
+          "InstanceCount": 1,
+          "VolumeSizeInGB": 10
+        },
+        "StoppingCondition": {
+          "MaxRuntimeInSeconds": 1800
+        }
+      }
+    },
+    {
+      "Name": "Evaluation",
+      "Type": "Processing",
+      "Arguments": {
+        "RoleArn": "arn:aws:iam::177641718542:role/LabRole",
+        "AppSpecification": {
+          "ImageUri": "683313688378.dkr.ecr.us-east-1.amazonaws.com/sagemaker-xgboost:1.7-1",
+          "ContainerEntrypoint": [
+            "python3",
+            "/opt/ml/processing/input/code/evaluate.py"
+          ]
+        },
+        "ProcessingResources": {
+          "ClusterConfig": {
+            "InstanceCount": 1,
+            "InstanceType": "ml.m5.large",
+            "VolumeSizeInGB": 10
+          }
+        },
+        "ProcessingInputs": [
+          {
+            "InputName": "code",
+            "S3Input": {
+              "S3Uri": "s3://basic-mlops/scripts/advanced/evaluate.py",
+              "LocalPath": "/opt/ml/processing/input/code",
+              "S3DataType": "S3Prefix",
+              "S3InputMode": "File"
+            }
+          },
+          {
+            "InputName": "model",
+            "S3Input": {
+              "S3Uri": {
+                "Get": "Steps.Training.ModelArtifacts.S3ModelArtifacts"
+              },
+              "LocalPath": "/opt/ml/processing/input/model",
+              "S3DataType": "S3Prefix",
+              "S3InputMode": "File"
+            }
+          },
+          {
+            "InputName": "test-input",
+            "S3Input": {
+              "S3Uri": {
+                "Get": "Steps.Processing.ProcessingOutputConfig.Outputs['test'].S3Output.S3Uri"
+              },
+              "LocalPath": "/opt/ml/processing/input/test",
+              "S3DataType": "S3Prefix",
+              "S3InputMode": "File"
+            }
+          },
+          {
+            "InputName": "train-input",
+            "S3Input": {
+              "S3Uri": {
+                "Get": "Steps.Processing.ProcessingOutputConfig.Outputs['train'].S3Output.S3Uri"
+              },
+              "LocalPath": "/opt/ml/processing/input/train",
+              "S3DataType": "S3Prefix",
+              "S3InputMode": "File"
+            }
+          }
+        ],
+        "ProcessingOutputConfig": {
+          "Outputs": [
+            {
+              "OutputName": "evaluation",
+              "S3Output": {
+                "S3Uri": {
+                  "Std:Join": {
+                    "On": "/",
+                    "Values": [
+                      "s3://basic-mlops",
+                      "evaluation/advanced-pipeline",
+                      {
+                        "Get": "Execution.PipelineExecutionId"
+                      }
+                    ]
+                  }
+                },
+                "LocalPath": "/opt/ml/processing/output/evaluation",
+                "S3UploadMode": "EndOfJob"
+              }
+            }
+          ]
+        },
+        "StoppingCondition": {
+          "MaxRuntimeInSeconds": 1800
+        }
+      },
+      "PropertyFiles": [
+        {
+          "PropertyFileName": "EvaluationReport",
+          "OutputName": "evaluation",
+          "FilePath": "evaluation.json"
+        }
+      ]
+    },
+    {
+      "Name": "Condition",
+      "Type": "Condition",
+      "Arguments": {
+        "Conditions": [
+          {
+            "Type": "LessThanOrEqualTo",
+            "LeftValue": {
+              "Std:JsonGet": {
+                "PropertyFile": {
+                  "Get": "Steps.Evaluation.PropertyFiles.EvaluationReport"
+                },
+                "Path": "regression_metrics.rmse.value"
+              }
+            },
+            "RightValue": {
+              "Get": "Parameters.RMSEThreshold"
+            }
+          }
+        ],
+        "IfSteps": [
+          {
+            "Name": "RegisterModel",
+            "Type": "RegisterModel",
+            "Arguments": {
+              "ModelPackageGroupName": "AdvancedMLOpsModelGroup",
+              "ModelApprovalStatus": "PendingManualApproval",
+              "InferenceSpecification": {
+                "Containers": [
+                  {
+                    "Image": "683313688378.dkr.ecr.us-east-1.amazonaws.com/sagemaker-xgboost:1.7-1",
+                    "ModelDataUrl": {
+                      "Get": "Steps.Training.ModelArtifacts.S3ModelArtifacts"
+                    }
+                  }
+                ],
+                "SupportedContentTypes": [
+                  "text/csv"
+                ],
+                "SupportedResponseMIMETypes": [
+                  "text/csv"
+                ],
+                "SupportedRealtimeInferenceInstanceTypes": [
+                  "ml.m5.large"
+                ],
+                "SupportedTransformInstanceTypes": [
+                  "ml.m5.large"
+                ]
+              },
+              "ModelMetrics": {
+                "ModelQuality": {
+                  "Statistics": {
+                    "ContentType": "application/json",
+                    "S3Uri": {
+                      "Std:Join": {
+                        "On": "/",
+                        "Values": [
+                          {
+                            "Std:Join": {
+                              "On": "/",
+                              "Values": [
+                                "s3://basic-mlops",
+                                "evaluation/advanced-pipeline",
+                                {
+                                  "Get": "Execution.PipelineExecutionId"
+                                }
+                              ]
+                            }
+                          },
+                          "evaluation.json"
+                        ]
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "ElseSteps": []
+      }
+    }
+  ]
+}
