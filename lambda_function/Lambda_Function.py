@@ -10,7 +10,7 @@ def lambda_handler(event, context):
     bucket = event["detail"]["bucket"]["name"]
     key = event["detail"]["object"]["key"]
 
-    if bucket != BUCKET_NAME or key != "raw-data/data_v2.csv":
+    if bucket != BUCKET_NAME or not key.startswith("raw-data/") or not key.endswith(".csv"):
         return {"status": "ignored"}
 
     response = sm.start_pipeline_execution(
