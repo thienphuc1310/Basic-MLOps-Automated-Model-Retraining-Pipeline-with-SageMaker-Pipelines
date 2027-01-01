@@ -28,8 +28,13 @@ CATEGORICAL = [
 
 FEATURES = NUMERIC + CATEGORICAL
 
-# Load all CSV files in the S3 prefix, including nested folders.
-files = sorted(Path(BASE, "input", "raw").rglob("*.csv"))
+# Skip the advanced dataset when running the Basic pipeline.
+raw_dir = Path(BASE, "input", "raw")
+files = sorted(
+    file
+    for file in raw_dir.rglob("*.csv")
+    if file.relative_to(raw_dir).parts[0] != "advanced"
+)
 if not files:
     raise ValueError("No training CSV files found")
 
