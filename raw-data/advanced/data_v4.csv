@@ -1,0 +1,801 @@
+Customer ID,Age,Gender,Item Purchased,Category,Purchase Amount (USD),Location,Size,Color,Season,Review Rating,Subscription Status,Payment Method,Shipping Type,Discount Applied,Promo Code Used,Previous Purchases,Preferred Payment Method,Frequency of Purchases,Product Tier
+12001,51,Male,T-shirt,Clothing,55,Kansas,S,Red,Fall,4.4,Yes,Debit Card,Store Pickup,No,Yes,46,Credit Card,Weekly,Standard
+12002,64,Female,T-shirt,Clothing,22,New Mexico,M,Indigo,Summer,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Standard
+12003,68,Female,Boots,Footwear,86,Maine,L,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Premium
+12004,22,Female,T-shirt,Clothing,55,Montana,XL,Brown,Fall,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Premium
+12005,27,Male,Jacket,Outerwear,53,North Carolina,XL,Pink,Spring,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Standard
+12006,64,Male,Jacket,Outerwear,71,Georgia,M,Black,Spring,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Standard
+12007,51,Male,Sweater,Clothing,38,Kansas,L,Red,Winter,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Standard
+12008,53,Male,Boots,Footwear,41,New Jersey,L,Blue,Spring,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12009,31,Male,Boots,Footwear,72,Minnesota,S,Pink,Fall,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Premium
+12010,27,Male,Sweater,Clothing,31,North Carolina,M,Pink,Spring,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12011,38,Male,T-shirt,Clothing,27,Wisconsin,M,Brown,Fall,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12012,41,Male,T-shirt,Clothing,59,Connecticut,S,White,Winter,3.7,Yes,Venmo,Next Day Air,Yes,Yes,41,Debit Card,Monthly,Premium
+12013,27,Male,T-shirt,Clothing,47,North Carolina,XL,Pink,Fall,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12014,31,Male,Sweater,Clothing,58,Minnesota,S,Pink,Fall,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Standard
+12015,31,Male,T-shirt,Clothing,41,Minnesota,L,Pink,Fall,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Standard
+12016,54,Male,Jacket,Outerwear,70,Maryland,L,Red,Fall,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Standard
+12017,20,Male,T-shirt,Clothing,26,Minnesota,L,Peach,Summer,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Standard
+12018,51,Male,Boots,Footwear,88,Kansas,XL,Red,Spring,4.4,Yes,Debit Card,Store Pickup,No,Yes,46,Credit Card,Weekly,Premium
+12019,22,Female,Sweater,Clothing,59,Montana,S,Brown,Fall,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Standard
+12020,29,Male,Boots,Footwear,90,Maine,M,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Standard
+12021,63,Male,Boots,Footwear,51,New Mexico,L,Olive,Fall,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12022,31,Male,T-shirt,Clothing,28,Minnesota,XL,Pink,Winter,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Standard
+12023,29,Male,T-shirt,Clothing,29,Maine,M,Pink,Summer,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12024,29,Male,Sweater,Clothing,73,Maine,M,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Premium
+12025,60,Female,Sweater,Clothing,61,Pennsylvania,S,White,Fall,3.2,No,Bank Transfer,Store Pickup,Yes,No,26,Cash,Every 3 Months,Standard
+12026,69,Male,T-shirt,Clothing,62,Ohio,XL,Violet,Winter,2.5,No,PayPal,Store Pickup,Yes,No,6,Debit Card,Bi-Weekly,Premium
+12027,60,Female,Boots,Footwear,50,Pennsylvania,L,White,Spring,3.2,No,Bank Transfer,Store Pickup,Yes,No,26,Cash,Every 3 Months,Standard
+12028,29,Male,T-shirt,Clothing,37,Maine,XL,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12029,29,Male,Sweater,Clothing,45,Maine,XL,Pink,Fall,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12030,29,Male,T-shirt,Clothing,37,Maine,S,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Standard
+12031,38,Male,Jacket,Outerwear,47,Wisconsin,L,Brown,Spring,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12032,51,Male,Boots,Footwear,64,Kansas,M,Red,Spring,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Premium
+12033,29,Male,Sweater,Clothing,67,Maine,L,Pink,Fall,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Standard
+12034,29,Male,T-shirt,Clothing,58,Maine,M,Pink,Spring,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12035,22,Female,T-shirt,Clothing,17,Montana,L,Brown,Winter,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Standard
+12036,22,Female,Boots,Footwear,61,Montana,S,Brown,Winter,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Standard
+12037,51,Male,T-shirt,Clothing,28,Kansas,S,Red,Winter,4.4,Yes,Debit Card,Store Pickup,No,Yes,46,Credit Card,Weekly,Standard
+12038,18,Male,Boots,Footwear,78,New Hampshire,XL,Pink,Fall,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12039,18,Male,Sweater,Clothing,36,New Hampshire,S,Pink,Summer,2.6,No,Debit Card,Free Shipping,Yes,No,34,Debit Card,Quarterly,Standard
+12040,53,Male,Jacket,Outerwear,87,New Jersey,L,Blue,Fall,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Premium
+12041,64,Female,Jacket,Outerwear,63,New Mexico,M,Indigo,Winter,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Standard
+12042,22,Female,Jacket,Outerwear,69,Montana,S,Brown,Spring,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Premium
+12043,64,Male,T-shirt,Clothing,42,Georgia,M,Black,Fall,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Premium
+12044,38,Male,Boots,Footwear,57,Wisconsin,S,Brown,Spring,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12045,38,Male,Jacket,Outerwear,63,Wisconsin,S,Brown,Winter,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12046,22,Female,T-shirt,Clothing,23,Montana,L,Brown,Fall,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Standard
+12047,22,Female,T-shirt,Clothing,55,Montana,M,Brown,Winter,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Premium
+12048,60,Female,T-shirt,Clothing,31,Pennsylvania,S,White,Winter,3.2,No,Bank Transfer,Store Pickup,Yes,No,26,Cash,Every 3 Months,Standard
+12049,27,Male,Jacket,Outerwear,65,North Carolina,L,Pink,Spring,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Standard
+12050,29,Male,Jacket,Outerwear,75,Maine,S,Pink,Spring,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Premium
+12051,22,Female,Sweater,Clothing,60,Montana,L,Brown,Winter,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Standard
+12052,60,Female,Boots,Footwear,95,Pennsylvania,XL,White,Spring,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Premium
+12053,53,Male,Boots,Footwear,96,New Jersey,S,Blue,Summer,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Premium
+12054,54,Male,T-shirt,Clothing,43,Maryland,L,Red,Summer,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Standard
+12055,54,Male,T-shirt,Clothing,16,Maryland,M,Red,Summer,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Standard
+12056,27,Male,Boots,Footwear,53,North Carolina,L,Pink,Summer,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12057,51,Male,T-shirt,Clothing,51,Kansas,M,Red,Summer,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Standard
+12058,53,Male,Jacket,Outerwear,37,New Jersey,XL,Blue,Summer,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12059,18,Male,T-shirt,Clothing,43,New Hampshire,M,Pink,Summer,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12060,38,Male,Boots,Footwear,58,Wisconsin,M,Brown,Spring,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12061,20,Male,Sweater,Clothing,71,Minnesota,S,Peach,Summer,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Premium
+12062,29,Male,Sweater,Clothing,69,Maine,M,Pink,Summer,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12063,63,Male,Boots,Footwear,54,New Mexico,M,Olive,Fall,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12064,68,Female,Jacket,Outerwear,91,Maine,S,Yellow,Winter,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Premium
+12065,51,Male,T-shirt,Clothing,29,South Dakota,L,Green,Spring,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Standard
+12066,64,Male,T-shirt,Clothing,58,Georgia,XL,Black,Fall,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Standard
+12067,51,Male,T-shirt,Clothing,32,South Dakota,S,Green,Fall,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Standard
+12068,64,Female,Sweater,Clothing,48,New Mexico,XL,Indigo,Summer,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Standard
+12069,68,Female,Boots,Footwear,101,Maine,M,Yellow,Fall,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Premium
+12070,22,Female,Boots,Footwear,63,Montana,M,Brown,Summer,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Standard
+12071,20,Male,T-shirt,Clothing,21,Minnesota,S,Peach,Fall,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Standard
+12072,29,Male,Jacket,Outerwear,59,Maine,XL,Pink,Spring,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12073,53,Male,Sweater,Clothing,37,New Jersey,S,Blue,Spring,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12074,64,Female,Sweater,Clothing,99,New Mexico,XL,Indigo,Winter,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Premium
+12075,20,Male,Jacket,Outerwear,62,Minnesota,S,Peach,Spring,3.5,No,Credit Card,Standard,No,No,40,PayPal,Weekly,Standard
+12076,63,Male,Sweater,Clothing,50,New Mexico,XL,Olive,Fall,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12077,22,Female,Jacket,Outerwear,49,Montana,L,Brown,Winter,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Standard
+12078,38,Male,Boots,Footwear,56,Wisconsin,S,Brown,Fall,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12079,38,Male,Jacket,Outerwear,73,Wisconsin,M,Brown,Fall,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Premium
+12080,68,Female,T-shirt,Clothing,40,Maine,L,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Premium
+12081,64,Female,Boots,Footwear,93,New Mexico,L,Indigo,Fall,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Standard
+12082,54,Male,Boots,Footwear,74,Maryland,M,Red,Winter,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Premium
+12083,64,Male,Sweater,Clothing,70,Georgia,L,Black,Fall,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Standard
+12084,41,Male,Boots,Footwear,34,Connecticut,S,White,Spring,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
+12085,27,Male,Jacket,Outerwear,89,North Carolina,M,Pink,Winter,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Premium
+12086,20,Male,Boots,Footwear,86,Minnesota,S,Peach,Spring,3.5,No,Credit Card,Standard,No,No,40,PayPal,Weekly,Premium
+12087,20,Male,Boots,Footwear,94,Minnesota,S,Peach,Winter,3.5,No,Credit Card,Standard,No,No,40,PayPal,Weekly,Premium
+12088,41,Male,Sweater,Clothing,69,Connecticut,XL,White,Spring,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Premium
+12089,29,Male,Sweater,Clothing,75,Maine,L,Pink,Spring,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12090,64,Female,Boots,Footwear,80,New Mexico,M,Indigo,Fall,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Standard
+12091,29,Male,T-shirt,Clothing,19,Maine,M,Pink,Spring,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12092,27,Male,Jacket,Outerwear,69,North Carolina,XL,Pink,Summer,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Standard
+12093,64,Female,Sweater,Clothing,67,New Mexico,S,Indigo,Summer,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Premium
+12094,54,Male,Sweater,Clothing,37,Maryland,L,Red,Winter,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Standard
+12095,64,Female,Sweater,Clothing,59,New Mexico,L,Indigo,Fall,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Standard
+12096,27,Male,T-shirt,Clothing,57,North Carolina,M,Pink,Winter,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Premium
+12097,18,Male,T-shirt,Clothing,25,New Hampshire,M,Pink,Spring,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12098,22,Female,Jacket,Outerwear,56,Montana,M,Brown,Spring,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Standard
+12099,34,Female,Boots,Footwear,47,Virginia,S,Pink,Fall,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12100,64,Male,Sweater,Clothing,79,Georgia,S,Black,Spring,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Premium
+12101,64,Female,Sweater,Clothing,58,New Mexico,M,Indigo,Fall,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Standard
+12102,29,Male,Jacket,Outerwear,84,Maine,XL,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12103,31,Male,Boots,Footwear,50,Minnesota,L,Pink,Spring,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Standard
+12104,29,Male,Boots,Footwear,91,Maine,L,Pink,Fall,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Premium
+12105,51,Male,Jacket,Outerwear,68,South Dakota,S,Green,Fall,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Standard
+12106,38,Male,Jacket,Outerwear,48,Wisconsin,XL,Brown,Summer,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12107,53,Male,Jacket,Outerwear,65,New Jersey,XL,Blue,Spring,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12108,64,Male,Boots,Footwear,60,Georgia,M,Black,Summer,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12109,20,Male,T-shirt,Clothing,13,Minnesota,M,Peach,Summer,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Standard
+12110,54,Male,Boots,Footwear,91,Maryland,S,Red,Summer,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Premium
+12111,34,Female,Sweater,Clothing,26,Virginia,L,Pink,Fall,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12112,69,Male,Boots,Footwear,105,Ohio,S,Violet,Winter,2.5,No,PayPal,Store Pickup,Yes,No,6,Debit Card,Bi-Weekly,Premium
+12113,68,Female,Jacket,Outerwear,87,Maine,S,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Standard
+12114,64,Male,T-shirt,Clothing,43,Georgia,S,Black,Spring,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Standard
+12115,38,Male,Jacket,Outerwear,61,Wisconsin,S,Brown,Fall,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12116,68,Female,Sweater,Clothing,49,Maine,S,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12117,69,Male,Jacket,Outerwear,61,Ohio,M,Violet,Winter,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12118,51,Male,Boots,Footwear,87,South Dakota,XL,Green,Summer,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12119,48,Male,Jacket,Outerwear,70,Wisconsin,L,Maroon,Spring,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12120,68,Female,Boots,Footwear,91,Maine,XL,Yellow,Summer,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Premium
+12121,64,Female,Sweater,Clothing,47,New Mexico,M,Indigo,Summer,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Standard
+12122,53,Male,Sweater,Clothing,76,New Jersey,M,Blue,Fall,4.1,Yes,Bank Transfer,Standard,No,Yes,31,PayPal,Monthly,Premium
+12123,31,Male,Boots,Footwear,64,Minnesota,S,Pink,Summer,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Standard
+12124,63,Male,T-shirt,Clothing,50,New Mexico,L,Olive,Summer,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12125,63,Male,Jacket,Outerwear,84,New Mexico,M,Olive,Winter,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Premium
+12126,38,Male,Boots,Footwear,66,Wisconsin,S,Brown,Summer,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12127,29,Male,Sweater,Clothing,49,Maine,S,Pink,Summer,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Standard
+12128,53,Male,Sweater,Clothing,42,New Jersey,M,Blue,Summer,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12129,60,Female,Sweater,Clothing,63,Pennsylvania,L,White,Winter,3.2,No,Bank Transfer,Store Pickup,Yes,No,26,Cash,Every 3 Months,Standard
+12130,53,Male,Boots,Footwear,79,New Jersey,XL,Blue,Winter,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12131,20,Male,Jacket,Outerwear,121,Minnesota,M,Peach,Winter,3.5,No,Credit Card,Standard,No,No,40,PayPal,Weekly,Premium
+12132,34,Female,Sweater,Clothing,34,Virginia,XL,Pink,Winter,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12133,64,Male,Sweater,Clothing,42,Georgia,XL,Black,Fall,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12134,53,Male,Jacket,Outerwear,61,New Jersey,XL,Blue,Spring,4.1,Yes,Bank Transfer,Standard,No,Yes,31,PayPal,Monthly,Standard
+12135,68,Female,Sweater,Clothing,48,Maine,S,Yellow,Fall,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Premium
+12136,64,Male,Jacket,Outerwear,57,Georgia,XL,Black,Fall,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Standard
+12137,38,Male,Boots,Footwear,33,Wisconsin,S,Brown,Spring,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12138,22,Female,Jacket,Outerwear,74,Montana,XL,Brown,Summer,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Standard
+12139,29,Male,Sweater,Clothing,86,Maine,M,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Premium
+12140,18,Male,T-shirt,Clothing,51,New Hampshire,XL,Pink,Summer,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12141,64,Male,Boots,Footwear,99,Georgia,XL,Black,Fall,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Premium
+12142,53,Male,Sweater,Clothing,74,New Jersey,S,Blue,Winter,4.1,Yes,Bank Transfer,Standard,No,Yes,31,PayPal,Monthly,Premium
+12143,18,Male,T-shirt,Clothing,28,New Hampshire,M,Pink,Winter,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12144,22,Female,Boots,Footwear,90,Montana,M,Brown,Fall,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Standard
+12145,63,Male,Boots,Footwear,85,New Mexico,XL,Olive,Spring,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Premium
+12146,48,Male,T-shirt,Clothing,32,Wisconsin,M,Maroon,Spring,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12147,54,Male,Jacket,Outerwear,90,Maryland,L,Red,Spring,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Premium
+12148,54,Male,Jacket,Outerwear,79,Maryland,S,Red,Summer,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Premium
+12149,64,Female,Jacket,Outerwear,61,New Mexico,XL,Indigo,Fall,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Premium
+12150,38,Male,Boots,Footwear,59,Wisconsin,XL,Brown,Spring,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12151,51,Male,Sweater,Clothing,45,South Dakota,S,Green,Winter,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12152,22,Female,Sweater,Clothing,84,Montana,L,Brown,Winter,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Premium
+12153,64,Female,Boots,Footwear,58,New Mexico,XL,Indigo,Summer,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Standard
+12154,53,Male,T-shirt,Clothing,16,New Jersey,S,Blue,Summer,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12155,63,Male,Sweater,Clothing,28,New Mexico,S,Olive,Spring,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12156,29,Male,T-shirt,Clothing,27,Maine,M,Pink,Summer,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12157,29,Male,Sweater,Clothing,74,Maine,S,Pink,Fall,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Premium
+12158,64,Male,T-shirt,Clothing,55,Georgia,S,Black,Spring,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Premium
+12159,18,Male,Sweater,Clothing,57,New Hampshire,L,Pink,Fall,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12160,29,Male,Jacket,Outerwear,80,Maine,M,Pink,Fall,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Premium
+12161,48,Male,T-shirt,Clothing,48,Wisconsin,S,Maroon,Spring,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Premium
+12162,51,Male,Sweater,Clothing,55,South Dakota,M,Green,Summer,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12163,41,Male,T-shirt,Clothing,51,Connecticut,L,White,Winter,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Premium
+12164,63,Male,Boots,Footwear,47,New Mexico,M,Olive,Fall,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12165,31,Male,Jacket,Outerwear,66,Minnesota,L,Pink,Spring,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Premium
+12166,63,Male,T-shirt,Clothing,22,New Mexico,XL,Olive,Winter,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12167,22,Female,Boots,Footwear,106,Montana,L,Brown,Fall,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Premium
+12168,38,Male,Jacket,Outerwear,54,Wisconsin,L,Brown,Spring,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12169,38,Male,Boots,Footwear,64,Wisconsin,XL,Brown,Fall,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Premium
+12170,68,Female,Jacket,Outerwear,47,Maine,L,Yellow,Fall,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Standard
+12171,51,Male,Sweater,Clothing,74,Kansas,XL,Red,Spring,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Standard
+12172,18,Male,Boots,Footwear,49,New Hampshire,M,Pink,Spring,2.6,No,Debit Card,Free Shipping,Yes,No,34,Debit Card,Quarterly,Standard
+12173,54,Male,Boots,Footwear,50,Maryland,S,Red,Fall,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Standard
+12174,20,Male,Sweater,Clothing,43,Minnesota,XL,Peach,Fall,3.5,No,Credit Card,Standard,No,No,40,PayPal,Weekly,Standard
+12175,20,Male,Sweater,Clothing,46,Minnesota,XL,Peach,Winter,3.5,No,Credit Card,Standard,No,No,40,PayPal,Weekly,Standard
+12176,31,Male,Sweater,Clothing,82,Minnesota,XL,Pink,Summer,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Premium
+12177,20,Male,Sweater,Clothing,58,Minnesota,XL,Peach,Winter,3.5,No,Credit Card,Standard,No,No,40,PayPal,Weekly,Standard
+12178,20,Male,Jacket,Outerwear,78,Minnesota,M,Peach,Winter,3.5,No,Credit Card,Standard,No,No,40,PayPal,Weekly,Premium
+12179,69,Male,Boots,Footwear,56,Ohio,XL,Violet,Spring,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12180,29,Male,T-shirt,Clothing,44,Maine,XL,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12181,34,Female,T-shirt,Clothing,31,Virginia,XL,Pink,Fall,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12182,51,Male,T-shirt,Clothing,43,South Dakota,M,Green,Fall,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12183,27,Male,Boots,Footwear,86,North Carolina,XL,Pink,Spring,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12184,60,Female,Boots,Footwear,56,Pennsylvania,M,White,Spring,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12185,29,Male,Boots,Footwear,106,Maine,S,Pink,Spring,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Premium
+12186,68,Female,Boots,Footwear,69,Maine,S,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12187,64,Female,Jacket,Outerwear,101,New Mexico,L,Indigo,Spring,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Premium
+12188,54,Male,T-shirt,Clothing,56,Maryland,M,Red,Winter,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Premium
+12189,69,Male,Jacket,Outerwear,63,Ohio,XL,Violet,Fall,2.5,No,PayPal,Store Pickup,Yes,No,6,Debit Card,Bi-Weekly,Standard
+12190,63,Male,Boots,Footwear,72,New Mexico,S,Olive,Winter,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12191,51,Male,Boots,Footwear,77,Kansas,XL,Red,Fall,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Premium
+12192,64,Male,Sweater,Clothing,50,Georgia,XL,Black,Winter,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12193,63,Male,Boots,Footwear,69,New Mexico,M,Olive,Winter,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Premium
+12194,48,Male,Boots,Footwear,67,Wisconsin,L,Maroon,Fall,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12195,38,Male,T-shirt,Clothing,34,Wisconsin,S,Brown,Winter,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12196,48,Male,Boots,Footwear,86,Wisconsin,S,Maroon,Winter,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Premium
+12197,51,Male,Jacket,Outerwear,77,South Dakota,XL,Green,Summer,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Standard
+12198,53,Male,Sweater,Clothing,77,New Jersey,XL,Blue,Winter,4.1,Yes,Bank Transfer,Standard,No,Yes,31,PayPal,Monthly,Standard
+12199,18,Male,Sweater,Clothing,56,New Hampshire,XL,Pink,Summer,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12200,31,Male,Sweater,Clothing,45,Minnesota,L,Pink,Summer,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Standard
+12201,48,Male,Boots,Footwear,95,Wisconsin,L,Maroon,Summer,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Premium
+12202,22,Female,Boots,Footwear,97,Montana,XL,Brown,Winter,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Premium
+12203,68,Female,Jacket,Outerwear,74,Maine,S,Yellow,Summer,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Premium
+12204,48,Male,Sweater,Clothing,32,Wisconsin,XL,Maroon,Summer,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12205,60,Female,Jacket,Outerwear,93,Pennsylvania,L,White,Spring,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Premium
+12206,31,Male,Sweater,Clothing,50,Minnesota,M,Pink,Winter,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Standard
+12207,51,Male,Sweater,Clothing,57,South Dakota,S,Green,Spring,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12208,63,Male,Jacket,Outerwear,54,New Mexico,L,Olive,Spring,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12209,51,Male,Boots,Footwear,75,Kansas,L,Red,Spring,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Standard
+12210,34,Female,Jacket,Outerwear,44,Virginia,M,Pink,Summer,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12211,64,Female,Boots,Footwear,85,New Mexico,L,Indigo,Fall,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Premium
+12212,51,Male,T-shirt,Clothing,35,Kansas,XL,Red,Winter,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Standard
+12213,29,Male,T-shirt,Clothing,70,Maine,S,Pink,Fall,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Premium
+12214,54,Male,Boots,Footwear,85,Maryland,S,Red,Summer,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Premium
+12215,34,Female,Boots,Footwear,96,Virginia,M,Pink,Spring,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Premium
+12216,51,Male,T-shirt,Clothing,38,Kansas,S,Red,Summer,4.4,Yes,Debit Card,Store Pickup,No,Yes,46,Credit Card,Weekly,Standard
+12217,34,Female,Boots,Footwear,45,Virginia,XL,Pink,Winter,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12218,60,Female,T-shirt,Clothing,12,Pennsylvania,XL,White,Fall,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12219,54,Male,T-shirt,Clothing,12,Maryland,M,Red,Summer,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Standard
+12220,31,Male,T-shirt,Clothing,31,Minnesota,L,Pink,Spring,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Standard
+12221,29,Male,Sweater,Clothing,32,Maine,XL,Pink,Fall,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12222,63,Male,Boots,Footwear,49,New Mexico,M,Olive,Fall,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12223,69,Male,Jacket,Outerwear,52,Ohio,S,Violet,Winter,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12224,48,Male,T-shirt,Clothing,27,Wisconsin,L,Maroon,Fall,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12225,51,Male,Jacket,Outerwear,122,Kansas,XL,Red,Summer,4.4,Yes,Debit Card,Store Pickup,No,Yes,46,Credit Card,Weekly,Premium
+12226,27,Male,Boots,Footwear,57,North Carolina,S,Pink,Spring,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Standard
+12227,64,Female,T-shirt,Clothing,17,New Mexico,S,Indigo,Summer,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Standard
+12228,41,Male,Sweater,Clothing,44,Connecticut,XL,White,Summer,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
+12229,68,Female,T-shirt,Clothing,26,Maine,L,Yellow,Summer,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Standard
+12230,51,Male,Boots,Footwear,69,South Dakota,XL,Green,Fall,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12231,53,Male,Sweater,Clothing,69,New Jersey,M,Blue,Summer,4.1,Yes,Bank Transfer,Standard,No,Yes,31,PayPal,Monthly,Premium
+12232,64,Female,T-shirt,Clothing,27,New Mexico,S,Indigo,Summer,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Standard
+12233,38,Male,Boots,Footwear,66,Wisconsin,L,Brown,Spring,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12234,69,Male,Sweater,Clothing,45,Ohio,L,Violet,Winter,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12235,64,Female,Boots,Footwear,84,New Mexico,M,Indigo,Fall,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Premium
+12236,20,Male,Sweater,Clothing,54,Minnesota,L,Peach,Fall,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Standard
+12237,64,Male,Sweater,Clothing,42,Georgia,XL,Black,Summer,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Standard
+12238,51,Male,Jacket,Outerwear,31,Kansas,XL,Red,Summer,4.4,Yes,Debit Card,Store Pickup,No,Yes,46,Credit Card,Weekly,Standard
+12239,34,Female,Jacket,Outerwear,68,Virginia,M,Pink,Spring,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12240,63,Male,Jacket,Outerwear,53,New Mexico,L,Olive,Fall,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12241,41,Male,Sweater,Clothing,77,Connecticut,L,White,Winter,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Premium
+12242,34,Female,Boots,Footwear,64,Virginia,XL,Pink,Spring,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12243,31,Male,T-shirt,Clothing,40,Minnesota,M,Pink,Winter,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Premium
+12244,41,Male,Sweater,Clothing,39,Connecticut,XL,White,Spring,3.7,Yes,Venmo,Next Day Air,Yes,Yes,41,Debit Card,Monthly,Standard
+12245,64,Male,Jacket,Outerwear,76,Georgia,L,Black,Spring,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Premium
+12246,54,Male,Jacket,Outerwear,73,Maryland,S,Red,Summer,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Standard
+12247,48,Male,Sweater,Clothing,44,Wisconsin,L,Maroon,Fall,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12248,51,Male,Boots,Footwear,86,South Dakota,XL,Green,Fall,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Premium
+12249,38,Male,T-shirt,Clothing,35,Wisconsin,L,Brown,Spring,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12250,63,Male,Sweater,Clothing,41,New Mexico,S,Olive,Winter,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12251,54,Male,Boots,Footwear,65,Maryland,XL,Red,Spring,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Standard
+12252,63,Male,Jacket,Outerwear,86,New Mexico,S,Olive,Winter,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12253,18,Male,T-shirt,Clothing,20,New Hampshire,XL,Pink,Winter,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12254,27,Male,Jacket,Outerwear,79,North Carolina,M,Pink,Fall,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Premium
+12255,63,Male,Boots,Footwear,85,New Mexico,M,Olive,Winter,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12256,63,Male,T-shirt,Clothing,38,New Mexico,XL,Olive,Summer,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12257,41,Male,Sweater,Clothing,80,Connecticut,L,White,Spring,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Premium
+12258,54,Male,Sweater,Clothing,42,Maryland,S,Red,Spring,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Standard
+12259,41,Male,Jacket,Outerwear,97,Connecticut,XL,White,Fall,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Premium
+12260,20,Male,Jacket,Outerwear,64,Minnesota,XL,Peach,Summer,3.5,No,Credit Card,Standard,No,No,40,PayPal,Weekly,Standard
+12261,53,Male,Boots,Footwear,77,New Jersey,M,Blue,Winter,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Premium
+12262,41,Male,Jacket,Outerwear,72,Connecticut,XL,White,Winter,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
+12263,51,Male,Sweater,Clothing,73,Kansas,M,Red,Summer,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Premium
+12264,27,Male,Jacket,Outerwear,57,North Carolina,S,Pink,Spring,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Standard
+12265,31,Male,T-shirt,Clothing,32,Minnesota,XL,Pink,Fall,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Standard
+12266,64,Female,Jacket,Outerwear,61,New Mexico,XL,Indigo,Summer,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Standard
+12267,51,Male,Sweater,Clothing,27,South Dakota,XL,Green,Spring,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Standard
+12268,48,Male,Jacket,Outerwear,53,Wisconsin,S,Maroon,Fall,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12269,60,Female,Sweater,Clothing,62,Pennsylvania,XL,White,Fall,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12270,54,Male,Sweater,Clothing,56,Maryland,S,Red,Spring,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Premium
+12271,69,Male,T-shirt,Clothing,33,Ohio,S,Violet,Spring,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12272,41,Male,Sweater,Clothing,60,Connecticut,XL,White,Summer,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
+12273,20,Male,Jacket,Outerwear,97,Minnesota,M,Peach,Spring,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Premium
+12274,29,Male,Boots,Footwear,54,Maine,S,Pink,Fall,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Standard
+12275,48,Male,Jacket,Outerwear,38,Wisconsin,S,Maroon,Winter,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12276,27,Male,Boots,Footwear,82,North Carolina,S,Pink,Spring,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12277,38,Male,T-shirt,Clothing,61,Wisconsin,S,Brown,Summer,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Premium
+12278,69,Male,T-shirt,Clothing,33,Ohio,XL,Violet,Spring,2.5,No,PayPal,Store Pickup,Yes,No,6,Debit Card,Bi-Weekly,Standard
+12279,38,Male,T-shirt,Clothing,14,Wisconsin,M,Brown,Fall,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12280,22,Female,Jacket,Outerwear,114,Montana,S,Brown,Spring,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Premium
+12281,38,Male,Boots,Footwear,84,Wisconsin,XL,Brown,Summer,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Premium
+12282,54,Male,T-shirt,Clothing,22,Maryland,L,Red,Winter,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Standard
+12283,48,Male,T-shirt,Clothing,23,Wisconsin,M,Maroon,Spring,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12284,29,Male,Jacket,Outerwear,78,Maine,L,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Standard
+12285,54,Male,T-shirt,Clothing,27,Maryland,XL,Red,Summer,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Standard
+12286,51,Male,Jacket,Outerwear,62,Kansas,L,Red,Spring,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Standard
+12287,48,Male,Sweater,Clothing,40,Wisconsin,S,Maroon,Winter,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12288,34,Female,T-shirt,Clothing,68,Virginia,S,Pink,Summer,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Premium
+12289,31,Male,Sweater,Clothing,39,Minnesota,M,Pink,Summer,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Standard
+12290,53,Male,T-shirt,Clothing,67,New Jersey,XL,Blue,Fall,4.1,Yes,Bank Transfer,Standard,No,Yes,31,PayPal,Monthly,Premium
+12291,51,Male,Boots,Footwear,89,South Dakota,M,Green,Spring,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Premium
+12292,64,Male,Sweater,Clothing,47,Georgia,S,Black,Winter,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12293,63,Male,T-shirt,Clothing,58,New Mexico,M,Olive,Summer,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Premium
+12294,18,Male,Sweater,Clothing,70,New Hampshire,M,Pink,Fall,2.6,No,Debit Card,Free Shipping,Yes,No,34,Debit Card,Quarterly,Standard
+12295,68,Female,Jacket,Outerwear,73,Maine,XL,Yellow,Winter,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Standard
+12296,68,Female,Jacket,Outerwear,79,Maine,L,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Premium
+12297,51,Male,Boots,Footwear,76,South Dakota,XL,Green,Summer,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12298,41,Male,Sweater,Clothing,32,Connecticut,S,White,Fall,3.7,Yes,Venmo,Next Day Air,Yes,Yes,41,Debit Card,Monthly,Standard
+12299,48,Male,Boots,Footwear,76,Wisconsin,L,Maroon,Winter,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12300,60,Female,Boots,Footwear,99,Pennsylvania,M,White,Fall,3.2,No,Bank Transfer,Store Pickup,Yes,No,26,Cash,Every 3 Months,Premium
+12301,48,Male,Jacket,Outerwear,69,Wisconsin,XL,Maroon,Spring,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12302,60,Female,Jacket,Outerwear,71,Pennsylvania,S,White,Fall,3.2,No,Bank Transfer,Store Pickup,Yes,No,26,Cash,Every 3 Months,Standard
+12303,63,Male,Boots,Footwear,110,New Mexico,M,Olive,Summer,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Premium
+12304,34,Female,Jacket,Outerwear,47,Virginia,S,Pink,Winter,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12305,60,Female,Boots,Footwear,50,Pennsylvania,S,White,Fall,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12306,60,Female,T-shirt,Clothing,58,Pennsylvania,L,White,Winter,3.2,No,Bank Transfer,Store Pickup,Yes,No,26,Cash,Every 3 Months,Premium
+12307,29,Male,Sweater,Clothing,89,Maine,M,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Premium
+12308,51,Male,Jacket,Outerwear,75,South Dakota,XL,Green,Spring,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Standard
+12309,41,Male,Jacket,Outerwear,73,Connecticut,XL,White,Fall,3.7,Yes,Venmo,Next Day Air,Yes,Yes,41,Debit Card,Monthly,Standard
+12310,18,Male,Boots,Footwear,66,New Hampshire,L,Pink,Spring,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12311,63,Male,T-shirt,Clothing,65,New Mexico,S,Olive,Spring,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Premium
+12312,41,Male,Jacket,Outerwear,66,Connecticut,S,White,Spring,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
+12313,29,Male,Boots,Footwear,79,Maine,XL,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12314,29,Male,T-shirt,Clothing,23,Maine,S,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Standard
+12315,20,Male,Sweater,Clothing,58,Minnesota,XL,Peach,Fall,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Standard
+12316,64,Female,Jacket,Outerwear,76,New Mexico,L,Indigo,Fall,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Standard
+12317,34,Female,T-shirt,Clothing,69,Virginia,S,Pink,Fall,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Premium
+12318,41,Male,Boots,Footwear,86,Connecticut,S,White,Winter,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
+12319,29,Male,Jacket,Outerwear,71,Maine,XL,Pink,Spring,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12320,48,Male,Boots,Footwear,68,Wisconsin,L,Maroon,Summer,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Premium
+12321,41,Male,Jacket,Outerwear,69,Connecticut,XL,White,Winter,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
+12322,22,Female,Jacket,Outerwear,82,Montana,M,Brown,Fall,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Standard
+12323,41,Male,T-shirt,Clothing,54,Connecticut,XL,White,Winter,3.7,Yes,Venmo,Next Day Air,Yes,Yes,41,Debit Card,Monthly,Premium
+12324,34,Female,Sweater,Clothing,60,Virginia,S,Pink,Spring,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12325,48,Male,Boots,Footwear,80,Wisconsin,XL,Maroon,Summer,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12326,54,Male,T-shirt,Clothing,15,Maryland,XL,Red,Fall,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Standard
+12327,22,Female,Sweater,Clothing,69,Montana,XL,Brown,Summer,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Premium
+12328,29,Male,Sweater,Clothing,61,Maine,L,Pink,Summer,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Premium
+12329,54,Male,T-shirt,Clothing,51,Maryland,XL,Red,Fall,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Standard
+12330,38,Male,T-shirt,Clothing,32,Wisconsin,XL,Brown,Summer,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Premium
+12331,64,Male,T-shirt,Clothing,25,Georgia,XL,Black,Fall,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12332,51,Male,Jacket,Outerwear,66,South Dakota,M,Green,Spring,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Standard
+12333,53,Male,Jacket,Outerwear,71,New Jersey,L,Blue,Winter,4.1,Yes,Bank Transfer,Standard,No,Yes,31,PayPal,Monthly,Standard
+12334,64,Male,Boots,Footwear,55,Georgia,M,Black,Fall,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12335,68,Female,T-shirt,Clothing,29,Maine,L,Yellow,Summer,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12336,53,Male,Sweater,Clothing,70,New Jersey,L,Blue,Fall,4.1,Yes,Bank Transfer,Standard,No,Yes,31,PayPal,Monthly,Premium
+12337,27,Male,T-shirt,Clothing,55,North Carolina,M,Pink,Winter,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Premium
+12338,64,Female,Jacket,Outerwear,95,New Mexico,XL,Indigo,Winter,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Premium
+12339,22,Female,Boots,Footwear,84,Montana,M,Brown,Summer,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Standard
+12340,60,Female,Sweater,Clothing,45,Pennsylvania,XL,White,Spring,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12341,51,Male,T-shirt,Clothing,39,Kansas,XL,Red,Summer,4.4,Yes,Debit Card,Store Pickup,No,Yes,46,Credit Card,Weekly,Standard
+12342,54,Male,Sweater,Clothing,76,Maryland,XL,Red,Winter,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Premium
+12343,53,Male,Sweater,Clothing,37,New Jersey,M,Blue,Spring,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12344,48,Male,T-shirt,Clothing,62,Wisconsin,M,Maroon,Fall,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12345,64,Male,Jacket,Outerwear,34,Georgia,L,Black,Fall,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12346,68,Female,T-shirt,Clothing,39,Maine,L,Yellow,Fall,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12347,64,Female,Sweater,Clothing,44,New Mexico,S,Indigo,Summer,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Standard
+12348,41,Male,Boots,Footwear,70,Connecticut,S,White,Spring,3.7,Yes,Venmo,Next Day Air,Yes,Yes,41,Debit Card,Monthly,Standard
+12349,22,Female,Jacket,Outerwear,83,Montana,S,Brown,Spring,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Premium
+12350,51,Male,Boots,Footwear,58,South Dakota,XL,Green,Winter,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Standard
+12351,68,Female,Sweater,Clothing,33,Maine,S,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Standard
+12352,18,Male,Sweater,Clothing,63,New Hampshire,XL,Pink,Summer,2.6,No,Debit Card,Free Shipping,Yes,No,34,Debit Card,Quarterly,Standard
+12353,48,Male,Jacket,Outerwear,51,Wisconsin,L,Maroon,Winter,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12354,53,Male,Sweater,Clothing,62,New Jersey,M,Blue,Spring,4.1,Yes,Bank Transfer,Standard,No,Yes,31,PayPal,Monthly,Standard
+12355,48,Male,Sweater,Clothing,52,Wisconsin,S,Maroon,Winter,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12356,41,Male,Jacket,Outerwear,68,Connecticut,XL,White,Summer,3.7,Yes,Venmo,Next Day Air,Yes,Yes,41,Debit Card,Monthly,Standard
+12357,38,Male,Boots,Footwear,88,Wisconsin,L,Brown,Winter,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Premium
+12358,63,Male,Jacket,Outerwear,64,New Mexico,M,Olive,Winter,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12359,41,Male,Boots,Footwear,95,Connecticut,L,White,Fall,3.7,Yes,Venmo,Next Day Air,Yes,Yes,41,Debit Card,Monthly,Standard
+12360,51,Male,T-shirt,Clothing,38,Kansas,M,Red,Summer,4.4,Yes,Debit Card,Store Pickup,No,Yes,46,Credit Card,Weekly,Standard
+12361,48,Male,T-shirt,Clothing,53,Wisconsin,S,Maroon,Summer,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Premium
+12362,64,Female,Boots,Footwear,93,New Mexico,S,Indigo,Summer,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Premium
+12363,64,Female,Sweater,Clothing,43,New Mexico,S,Indigo,Spring,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Standard
+12364,29,Male,Jacket,Outerwear,78,Maine,XL,Pink,Spring,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Premium
+12365,51,Male,T-shirt,Clothing,45,Kansas,M,Red,Summer,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Premium
+12366,64,Female,T-shirt,Clothing,55,New Mexico,S,Indigo,Winter,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Premium
+12367,64,Male,Sweater,Clothing,66,Georgia,L,Black,Summer,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Premium
+12368,18,Male,Jacket,Outerwear,70,New Hampshire,M,Pink,Spring,2.6,No,Debit Card,Free Shipping,Yes,No,34,Debit Card,Quarterly,Standard
+12369,68,Female,Boots,Footwear,86,Maine,L,Yellow,Summer,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Standard
+12370,48,Male,Jacket,Outerwear,57,Wisconsin,S,Maroon,Summer,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12371,38,Male,Jacket,Outerwear,64,Wisconsin,M,Brown,Fall,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12372,41,Male,Boots,Footwear,71,Connecticut,S,White,Winter,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
+12373,69,Male,Sweater,Clothing,33,Ohio,M,Violet,Summer,2.5,No,PayPal,Store Pickup,Yes,No,6,Debit Card,Bi-Weekly,Standard
+12374,31,Male,T-shirt,Clothing,29,Minnesota,M,Pink,Summer,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Standard
+12375,18,Male,T-shirt,Clothing,78,New Hampshire,M,Pink,Summer,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Premium
+12376,48,Male,T-shirt,Clothing,34,Wisconsin,S,Maroon,Spring,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12377,48,Male,Jacket,Outerwear,92,Wisconsin,XL,Maroon,Winter,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Premium
+12378,34,Female,Boots,Footwear,60,Virginia,S,Pink,Spring,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12379,53,Male,Jacket,Outerwear,50,New Jersey,L,Blue,Summer,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12380,22,Female,Boots,Footwear,92,Montana,S,Brown,Winter,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Premium
+12381,63,Male,Sweater,Clothing,64,New Mexico,S,Olive,Spring,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12382,22,Female,T-shirt,Clothing,54,Montana,M,Brown,Winter,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Premium
+12383,63,Male,Sweater,Clothing,52,New Mexico,L,Olive,Spring,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12384,27,Male,Boots,Footwear,84,North Carolina,XL,Pink,Summer,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Premium
+12385,63,Male,Sweater,Clothing,87,New Mexico,S,Olive,Spring,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Premium
+12386,54,Male,T-shirt,Clothing,41,Maryland,L,Red,Fall,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Standard
+12387,68,Female,T-shirt,Clothing,37,Maine,XL,Yellow,Fall,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Standard
+12388,68,Female,Boots,Footwear,89,Maine,M,Yellow,Winter,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Premium
+12389,64,Male,Jacket,Outerwear,64,Georgia,XL,Black,Fall,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12390,51,Male,Jacket,Outerwear,71,South Dakota,M,Green,Winter,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12391,29,Male,Jacket,Outerwear,43,Maine,XL,Pink,Fall,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Standard
+12392,34,Female,Jacket,Outerwear,52,Virginia,L,Pink,Fall,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Premium
+12393,48,Male,Jacket,Outerwear,75,Wisconsin,S,Maroon,Winter,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12394,68,Female,Sweater,Clothing,77,Maine,XL,Yellow,Winter,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Premium
+12395,31,Male,Jacket,Outerwear,76,Minnesota,S,Pink,Winter,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Premium
+12396,34,Female,T-shirt,Clothing,35,Virginia,XL,Pink,Winter,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12397,38,Male,Boots,Footwear,87,Wisconsin,M,Brown,Winter,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Premium
+12398,63,Male,Sweater,Clothing,38,New Mexico,M,Olive,Fall,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12399,22,Female,Boots,Footwear,78,Montana,S,Brown,Winter,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Standard
+12400,41,Male,Sweater,Clothing,49,Connecticut,S,White,Spring,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Premium
+12401,34,Female,T-shirt,Clothing,37,Virginia,L,Pink,Summer,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Premium
+12402,18,Male,T-shirt,Clothing,22,New Hampshire,M,Pink,Spring,2.6,No,Debit Card,Free Shipping,Yes,No,34,Debit Card,Quarterly,Standard
+12403,31,Male,Sweater,Clothing,89,Minnesota,L,Pink,Fall,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Premium
+12404,68,Female,Jacket,Outerwear,103,Maine,L,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Premium
+12405,31,Male,T-shirt,Clothing,38,Minnesota,L,Pink,Summer,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Standard
+12406,51,Male,Boots,Footwear,52,Kansas,M,Red,Spring,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Standard
+12407,27,Male,T-shirt,Clothing,20,North Carolina,S,Pink,Winter,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Standard
+12408,53,Male,Boots,Footwear,75,New Jersey,M,Blue,Winter,4.1,Yes,Bank Transfer,Standard,No,Yes,31,PayPal,Monthly,Standard
+12409,69,Male,Jacket,Outerwear,79,Ohio,XL,Violet,Fall,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12410,22,Female,Sweater,Clothing,74,Montana,L,Brown,Fall,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Premium
+12411,41,Male,T-shirt,Clothing,23,Connecticut,S,White,Summer,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
+12412,41,Male,Sweater,Clothing,29,Connecticut,XL,White,Fall,3.7,Yes,Venmo,Next Day Air,Yes,Yes,41,Debit Card,Monthly,Standard
+12413,22,Female,Sweater,Clothing,29,Montana,XL,Brown,Summer,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Standard
+12414,22,Female,Sweater,Clothing,56,Montana,L,Brown,Fall,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Premium
+12415,69,Male,T-shirt,Clothing,34,Ohio,XL,Violet,Spring,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12416,31,Male,Boots,Footwear,67,Minnesota,M,Pink,Spring,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Standard
+12417,64,Female,Sweater,Clothing,81,New Mexico,M,Indigo,Winter,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Premium
+12418,60,Female,Boots,Footwear,84,Pennsylvania,L,White,Spring,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Premium
+12419,64,Female,T-shirt,Clothing,26,New Mexico,M,Indigo,Fall,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Standard
+12420,41,Male,T-shirt,Clothing,34,Connecticut,L,White,Spring,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
+12421,18,Male,Sweater,Clothing,52,New Hampshire,S,Pink,Fall,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12422,54,Male,Jacket,Outerwear,43,Maryland,L,Red,Fall,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Standard
+12423,63,Male,Sweater,Clothing,75,New Mexico,XL,Olive,Spring,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Premium
+12424,51,Male,T-shirt,Clothing,44,South Dakota,XL,Green,Winter,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Standard
+12425,38,Male,T-shirt,Clothing,45,Wisconsin,M,Brown,Winter,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12426,34,Female,Boots,Footwear,61,Virginia,M,Pink,Spring,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12427,64,Male,T-shirt,Clothing,25,Georgia,M,Black,Spring,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12428,29,Male,T-shirt,Clothing,67,Maine,M,Pink,Spring,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12429,54,Male,Boots,Footwear,94,Maryland,L,Red,Spring,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Standard
+12430,60,Female,Boots,Footwear,74,Pennsylvania,M,White,Summer,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12431,18,Male,Boots,Footwear,66,New Hampshire,L,Pink,Summer,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12432,27,Male,Sweater,Clothing,37,North Carolina,XL,Pink,Winter,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12433,54,Male,Sweater,Clothing,69,Maryland,XL,Red,Summer,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Standard
+12434,22,Female,T-shirt,Clothing,40,Montana,S,Brown,Fall,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Standard
+12435,27,Male,Jacket,Outerwear,47,North Carolina,M,Pink,Fall,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12436,63,Male,Jacket,Outerwear,41,New Mexico,L,Olive,Spring,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12437,63,Male,Boots,Footwear,51,New Mexico,XL,Olive,Spring,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12438,48,Male,T-shirt,Clothing,60,Wisconsin,S,Maroon,Summer,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Premium
+12439,60,Female,Boots,Footwear,68,Pennsylvania,XL,White,Winter,3.2,No,Bank Transfer,Store Pickup,Yes,No,26,Cash,Every 3 Months,Standard
+12440,41,Male,Jacket,Outerwear,62,Connecticut,S,White,Winter,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
+12441,64,Female,Sweater,Clothing,52,New Mexico,L,Indigo,Summer,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Standard
+12442,54,Male,Jacket,Outerwear,58,Maryland,M,Red,Spring,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Premium
+12443,69,Male,Boots,Footwear,74,Ohio,S,Violet,Summer,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12444,31,Male,Jacket,Outerwear,59,Minnesota,XL,Pink,Summer,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Premium
+12445,41,Male,Sweater,Clothing,29,Connecticut,M,White,Summer,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
+12446,34,Female,Boots,Footwear,62,Virginia,L,Pink,Spring,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12447,34,Female,Boots,Footwear,90,Virginia,S,Pink,Spring,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12448,54,Male,Sweater,Clothing,53,Maryland,L,Red,Fall,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Standard
+12449,68,Female,Jacket,Outerwear,46,Maine,M,Yellow,Summer,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12450,31,Male,T-shirt,Clothing,35,Minnesota,S,Pink,Summer,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Standard
+12451,18,Male,Sweater,Clothing,57,New Hampshire,S,Pink,Winter,2.6,No,Debit Card,Free Shipping,Yes,No,34,Debit Card,Quarterly,Premium
+12452,48,Male,Jacket,Outerwear,75,Wisconsin,S,Maroon,Spring,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Premium
+12453,68,Female,Sweater,Clothing,73,Maine,M,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Premium
+12454,64,Male,Sweater,Clothing,96,Georgia,S,Black,Fall,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Premium
+12455,68,Female,Sweater,Clothing,35,Maine,M,Yellow,Winter,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Standard
+12456,38,Male,Sweater,Clothing,51,Wisconsin,XL,Brown,Winter,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12457,20,Male,T-shirt,Clothing,57,Minnesota,XL,Peach,Fall,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Premium
+12458,38,Male,Sweater,Clothing,40,Wisconsin,L,Brown,Summer,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12459,53,Male,T-shirt,Clothing,33,New Jersey,S,Blue,Spring,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12460,68,Female,Jacket,Outerwear,74,Maine,L,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Premium
+12461,27,Male,Sweater,Clothing,78,North Carolina,M,Pink,Spring,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Premium
+12462,38,Male,T-shirt,Clothing,41,Wisconsin,L,Brown,Winter,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12463,27,Male,Sweater,Clothing,47,North Carolina,S,Pink,Fall,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12464,60,Female,Boots,Footwear,57,Pennsylvania,XL,White,Summer,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12465,53,Male,Sweater,Clothing,37,New Jersey,M,Blue,Fall,4.1,Yes,Bank Transfer,Standard,No,Yes,31,PayPal,Monthly,Standard
+12466,51,Male,Boots,Footwear,72,South Dakota,L,Green,Fall,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12467,27,Male,Sweater,Clothing,75,North Carolina,L,Pink,Spring,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Premium
+12468,34,Female,Jacket,Outerwear,53,Virginia,L,Pink,Spring,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12469,34,Female,Sweater,Clothing,49,Virginia,XL,Pink,Fall,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12470,60,Female,Sweater,Clothing,70,Pennsylvania,S,White,Winter,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Premium
+12471,63,Male,Boots,Footwear,77,New Mexico,S,Olive,Winter,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12472,38,Male,T-shirt,Clothing,50,Wisconsin,L,Brown,Winter,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Premium
+12473,31,Male,Sweater,Clothing,42,Minnesota,S,Pink,Summer,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Standard
+12474,18,Male,Jacket,Outerwear,69,New Hampshire,L,Pink,Winter,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12475,68,Female,Boots,Footwear,93,Maine,S,Yellow,Fall,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Premium
+12476,48,Male,T-shirt,Clothing,21,Wisconsin,S,Maroon,Winter,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12477,60,Female,T-shirt,Clothing,17,Pennsylvania,M,White,Spring,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12478,34,Female,Boots,Footwear,51,Virginia,L,Pink,Winter,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12479,38,Male,Sweater,Clothing,78,Wisconsin,XL,Brown,Winter,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Premium
+12480,51,Male,Boots,Footwear,70,South Dakota,XL,Green,Spring,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12481,38,Male,Sweater,Clothing,64,Wisconsin,S,Brown,Summer,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12482,38,Male,Sweater,Clothing,86,Wisconsin,XL,Brown,Winter,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Premium
+12483,51,Male,Boots,Footwear,65,South Dakota,XL,Green,Summer,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12484,51,Male,Boots,Footwear,89,South Dakota,XL,Green,Fall,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Premium
+12485,68,Female,Boots,Footwear,52,Maine,S,Yellow,Summer,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12486,53,Male,Boots,Footwear,91,New Jersey,S,Blue,Summer,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Premium
+12487,68,Female,Boots,Footwear,64,Maine,L,Yellow,Summer,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12488,64,Female,Boots,Footwear,49,New Mexico,S,Indigo,Spring,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Standard
+12489,68,Female,T-shirt,Clothing,32,Maine,L,Yellow,Winter,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12490,18,Male,Jacket,Outerwear,44,New Hampshire,M,Pink,Summer,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12491,48,Male,Jacket,Outerwear,53,Wisconsin,M,Maroon,Summer,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12492,68,Female,Jacket,Outerwear,65,Maine,M,Yellow,Fall,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Premium
+12493,48,Male,Jacket,Outerwear,61,Wisconsin,XL,Maroon,Summer,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12494,68,Female,Sweater,Clothing,48,Maine,L,Yellow,Winter,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12495,38,Male,Jacket,Outerwear,78,Wisconsin,M,Brown,Summer,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Premium
+12496,41,Male,T-shirt,Clothing,39,Connecticut,M,White,Winter,3.7,Yes,Venmo,Next Day Air,Yes,Yes,41,Debit Card,Monthly,Standard
+12497,27,Male,Jacket,Outerwear,58,North Carolina,L,Pink,Summer,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Standard
+12498,34,Female,Jacket,Outerwear,50,Virginia,XL,Pink,Spring,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12499,18,Male,T-shirt,Clothing,40,New Hampshire,S,Pink,Summer,2.6,No,Debit Card,Free Shipping,Yes,No,34,Debit Card,Quarterly,Standard
+12500,31,Male,Sweater,Clothing,50,Minnesota,XL,Pink,Summer,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Standard
+12501,27,Male,Boots,Footwear,91,North Carolina,XL,Pink,Spring,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Premium
+12502,48,Male,Sweater,Clothing,36,Wisconsin,S,Maroon,Spring,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12503,64,Male,Boots,Footwear,45,Georgia,L,Black,Fall,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Standard
+12504,34,Female,T-shirt,Clothing,60,Virginia,M,Pink,Fall,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Premium
+12505,63,Male,Sweater,Clothing,65,New Mexico,L,Olive,Spring,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Premium
+12506,64,Male,Boots,Footwear,79,Georgia,XL,Black,Winter,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Standard
+12507,31,Male,Boots,Footwear,74,Minnesota,XL,Pink,Fall,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Standard
+12508,27,Male,Jacket,Outerwear,63,North Carolina,S,Pink,Summer,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12509,38,Male,Boots,Footwear,72,Wisconsin,S,Brown,Summer,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12510,68,Female,T-shirt,Clothing,48,Maine,M,Yellow,Fall,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Premium
+12511,27,Male,Sweater,Clothing,55,North Carolina,S,Pink,Spring,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Premium
+12512,60,Female,T-shirt,Clothing,12,Pennsylvania,L,White,Spring,3.2,No,Bank Transfer,Store Pickup,Yes,No,26,Cash,Every 3 Months,Standard
+12513,29,Male,T-shirt,Clothing,57,Maine,L,Pink,Spring,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Premium
+12514,64,Female,Jacket,Outerwear,93,New Mexico,S,Indigo,Summer,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Premium
+12515,63,Male,Jacket,Outerwear,49,New Mexico,L,Olive,Summer,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12516,54,Male,Sweater,Clothing,43,Maryland,XL,Red,Spring,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Standard
+12517,29,Male,Sweater,Clothing,67,Maine,L,Pink,Fall,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12518,64,Male,T-shirt,Clothing,39,Georgia,S,Black,Winter,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12519,34,Female,Jacket,Outerwear,63,Virginia,L,Pink,Spring,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12520,22,Female,Sweater,Clothing,71,Montana,L,Brown,Spring,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Premium
+12521,51,Male,Sweater,Clothing,44,South Dakota,XL,Green,Summer,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Standard
+12522,69,Male,Boots,Footwear,36,Ohio,M,Violet,Spring,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12523,68,Female,T-shirt,Clothing,53,Maine,M,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Premium
+12524,20,Male,Sweater,Clothing,34,Minnesota,S,Peach,Fall,3.5,No,Credit Card,Standard,No,No,40,PayPal,Weekly,Standard
+12525,64,Male,T-shirt,Clothing,50,Georgia,L,Black,Winter,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12526,69,Male,Jacket,Outerwear,61,Ohio,M,Violet,Fall,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12527,51,Male,Jacket,Outerwear,52,Kansas,L,Red,Winter,4.4,Yes,Debit Card,Store Pickup,No,Yes,46,Credit Card,Weekly,Standard
+12528,48,Male,Sweater,Clothing,84,Wisconsin,S,Maroon,Summer,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Premium
+12529,18,Male,Jacket,Outerwear,56,New Hampshire,M,Pink,Fall,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12530,20,Male,Jacket,Outerwear,87,Minnesota,M,Peach,Winter,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Premium
+12531,18,Male,Jacket,Outerwear,78,New Hampshire,XL,Pink,Winter,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12532,29,Male,Sweater,Clothing,72,Maine,S,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Premium
+12533,53,Male,Boots,Footwear,52,New Jersey,L,Blue,Fall,4.1,Yes,Bank Transfer,Standard,No,Yes,31,PayPal,Monthly,Standard
+12534,63,Male,Sweater,Clothing,88,New Mexico,XL,Olive,Summer,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Premium
+12535,41,Male,T-shirt,Clothing,38,Connecticut,XL,White,Summer,3.7,Yes,Venmo,Next Day Air,Yes,Yes,41,Debit Card,Monthly,Standard
+12536,51,Male,T-shirt,Clothing,21,South Dakota,M,Green,Spring,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12537,18,Male,Sweater,Clothing,44,New Hampshire,XL,Pink,Summer,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12538,60,Female,Jacket,Outerwear,49,Pennsylvania,S,White,Fall,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12539,64,Male,Sweater,Clothing,79,Georgia,L,Black,Winter,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12540,27,Male,Jacket,Outerwear,67,North Carolina,XL,Pink,Winter,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12541,31,Male,Boots,Footwear,85,Minnesota,L,Pink,Fall,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Premium
+12542,29,Male,Jacket,Outerwear,32,Maine,S,Pink,Fall,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12543,38,Male,Jacket,Outerwear,73,Wisconsin,S,Brown,Winter,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12544,20,Male,Boots,Footwear,56,Minnesota,M,Peach,Fall,3.5,No,Credit Card,Standard,No,No,40,PayPal,Weekly,Standard
+12545,64,Female,Jacket,Outerwear,62,New Mexico,L,Indigo,Spring,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Premium
+12546,51,Male,Jacket,Outerwear,59,Kansas,M,Red,Winter,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Standard
+12547,27,Male,Sweater,Clothing,50,North Carolina,XL,Pink,Winter,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Premium
+12548,68,Female,Boots,Footwear,76,Maine,XL,Yellow,Fall,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12549,68,Female,Boots,Footwear,78,Maine,M,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12550,38,Male,T-shirt,Clothing,53,Wisconsin,L,Brown,Spring,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12551,68,Female,Sweater,Clothing,34,Maine,M,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12552,20,Male,T-shirt,Clothing,28,Minnesota,S,Peach,Winter,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Standard
+12553,38,Male,Jacket,Outerwear,67,Wisconsin,M,Brown,Fall,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12554,18,Male,Boots,Footwear,69,New Hampshire,XL,Pink,Fall,2.6,No,Debit Card,Free Shipping,Yes,No,34,Debit Card,Quarterly,Standard
+12555,29,Male,T-shirt,Clothing,60,Maine,S,Pink,Summer,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Standard
+12556,64,Female,Boots,Footwear,50,New Mexico,L,Indigo,Summer,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Standard
+12557,60,Female,T-shirt,Clothing,63,Pennsylvania,S,White,Spring,3.2,No,Bank Transfer,Store Pickup,Yes,No,26,Cash,Every 3 Months,Premium
+12558,51,Male,T-shirt,Clothing,33,Kansas,M,Red,Fall,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Standard
+12559,20,Male,T-shirt,Clothing,24,Minnesota,L,Peach,Fall,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Standard
+12560,34,Female,Sweater,Clothing,37,Virginia,L,Pink,Fall,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12561,69,Male,T-shirt,Clothing,43,Ohio,M,Violet,Spring,2.5,No,PayPal,Store Pickup,Yes,No,6,Debit Card,Bi-Weekly,Standard
+12562,63,Male,T-shirt,Clothing,55,New Mexico,M,Olive,Spring,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Premium
+12563,64,Female,Jacket,Outerwear,87,New Mexico,L,Indigo,Winter,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Standard
+12564,68,Female,Sweater,Clothing,52,Maine,XL,Yellow,Summer,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Standard
+12565,63,Male,T-shirt,Clothing,46,New Mexico,XL,Olive,Fall,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12566,53,Male,Sweater,Clothing,78,New Jersey,M,Blue,Fall,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Premium
+12567,48,Male,Jacket,Outerwear,64,Wisconsin,XL,Maroon,Summer,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12568,53,Male,Jacket,Outerwear,70,New Jersey,XL,Blue,Summer,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12569,31,Male,Jacket,Outerwear,48,Minnesota,L,Pink,Summer,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Standard
+12570,54,Male,Sweater,Clothing,72,Maryland,XL,Red,Winter,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Premium
+12571,54,Male,Boots,Footwear,72,Maryland,S,Red,Fall,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Standard
+12572,20,Male,Sweater,Clothing,68,Minnesota,XL,Peach,Spring,3.5,No,Credit Card,Standard,No,No,40,PayPal,Weekly,Premium
+12573,48,Male,Jacket,Outerwear,63,Wisconsin,S,Maroon,Spring,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12574,34,Female,Jacket,Outerwear,58,Virginia,L,Pink,Summer,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12575,51,Male,T-shirt,Clothing,67,Kansas,XL,Red,Spring,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Premium
+12576,64,Male,Jacket,Outerwear,87,Georgia,M,Black,Summer,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Premium
+12577,69,Male,T-shirt,Clothing,29,Ohio,L,Violet,Spring,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12578,53,Male,Sweater,Clothing,40,New Jersey,S,Blue,Winter,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12579,51,Male,Sweater,Clothing,49,South Dakota,L,Green,Summer,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Standard
+12580,34,Female,T-shirt,Clothing,25,Virginia,L,Pink,Winter,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12581,22,Female,Boots,Footwear,66,Montana,L,Brown,Fall,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Standard
+12582,63,Male,T-shirt,Clothing,12,New Mexico,M,Olive,Spring,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12583,29,Male,Boots,Footwear,88,Maine,M,Pink,Spring,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Premium
+12584,29,Male,Sweater,Clothing,54,Maine,S,Pink,Fall,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Premium
+12585,53,Male,T-shirt,Clothing,48,New Jersey,XL,Blue,Summer,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Premium
+12586,31,Male,Jacket,Outerwear,93,Minnesota,M,Pink,Spring,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Premium
+12587,64,Male,Sweater,Clothing,59,Georgia,XL,Black,Spring,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12588,34,Female,Boots,Footwear,84,Virginia,L,Pink,Spring,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12589,27,Male,T-shirt,Clothing,58,North Carolina,S,Pink,Summer,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Premium
+12590,54,Male,T-shirt,Clothing,25,Maryland,M,Red,Fall,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Premium
+12591,48,Male,Sweater,Clothing,58,Wisconsin,S,Maroon,Winter,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12592,69,Male,Jacket,Outerwear,45,Ohio,L,Violet,Spring,2.5,No,PayPal,Store Pickup,Yes,No,6,Debit Card,Bi-Weekly,Standard
+12593,34,Female,Sweater,Clothing,34,Virginia,M,Pink,Winter,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12594,22,Female,Sweater,Clothing,59,Montana,S,Brown,Summer,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Standard
+12595,48,Male,Boots,Footwear,101,Wisconsin,XL,Maroon,Fall,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Premium
+12596,64,Female,T-shirt,Clothing,63,New Mexico,L,Indigo,Spring,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Premium
+12597,51,Male,Jacket,Outerwear,98,South Dakota,S,Green,Fall,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Premium
+12598,68,Female,T-shirt,Clothing,50,Maine,S,Yellow,Summer,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Premium
+12599,41,Male,Jacket,Outerwear,54,Connecticut,L,White,Summer,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
+12600,34,Female,Jacket,Outerwear,50,Virginia,XL,Pink,Summer,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12601,69,Male,Sweater,Clothing,78,Ohio,XL,Violet,Summer,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Premium
+12602,64,Female,Jacket,Outerwear,47,New Mexico,XL,Indigo,Winter,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Standard
+12603,68,Female,Sweater,Clothing,42,Maine,L,Yellow,Fall,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12604,54,Male,T-shirt,Clothing,41,Maryland,S,Red,Spring,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Standard
+12605,18,Male,Jacket,Outerwear,82,New Hampshire,XL,Pink,Summer,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Premium
+12606,31,Male,T-shirt,Clothing,61,Minnesota,L,Pink,Summer,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Premium
+12607,51,Male,Boots,Footwear,77,Kansas,M,Red,Fall,4.4,Yes,Debit Card,Store Pickup,No,Yes,46,Credit Card,Weekly,Premium
+12608,53,Male,T-shirt,Clothing,27,New Jersey,S,Blue,Fall,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12609,64,Female,Sweater,Clothing,83,New Mexico,XL,Indigo,Winter,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Premium
+12610,41,Male,Sweater,Clothing,52,Connecticut,S,White,Fall,3.7,Yes,Venmo,Next Day Air,Yes,Yes,41,Debit Card,Monthly,Standard
+12611,63,Male,Sweater,Clothing,51,New Mexico,XL,Olive,Spring,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12612,20,Male,Jacket,Outerwear,93,Minnesota,S,Peach,Summer,3.5,No,Credit Card,Standard,No,No,40,PayPal,Weekly,Premium
+12613,51,Male,Boots,Footwear,71,South Dakota,M,Green,Fall,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Standard
+12614,18,Male,Boots,Footwear,80,New Hampshire,M,Pink,Winter,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12615,51,Male,Jacket,Outerwear,45,South Dakota,L,Green,Spring,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Standard
+12616,29,Male,Sweater,Clothing,32,Maine,L,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12617,64,Female,T-shirt,Clothing,70,New Mexico,S,Indigo,Fall,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Premium
+12618,51,Male,Jacket,Outerwear,41,South Dakota,XL,Green,Winter,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12619,48,Male,Jacket,Outerwear,99,Wisconsin,S,Maroon,Winter,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Premium
+12620,54,Male,Sweater,Clothing,38,Maryland,M,Red,Fall,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Standard
+12621,38,Male,T-shirt,Clothing,24,Wisconsin,XL,Brown,Summer,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12622,18,Male,Sweater,Clothing,47,New Hampshire,S,Pink,Spring,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12623,69,Male,Boots,Footwear,62,Ohio,L,Violet,Winter,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12624,60,Female,T-shirt,Clothing,52,Pennsylvania,S,White,Winter,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12625,60,Female,T-shirt,Clothing,76,Pennsylvania,L,White,Summer,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Premium
+12626,54,Male,Jacket,Outerwear,27,Maryland,M,Red,Fall,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Standard
+12627,31,Male,Jacket,Outerwear,76,Minnesota,S,Pink,Winter,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Standard
+12628,22,Female,T-shirt,Clothing,12,Montana,S,Brown,Spring,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Standard
+12629,31,Male,Sweater,Clothing,58,Minnesota,XL,Pink,Winter,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Standard
+12630,63,Male,Jacket,Outerwear,62,New Mexico,XL,Olive,Fall,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12631,34,Female,Jacket,Outerwear,106,Virginia,M,Pink,Winter,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Premium
+12632,68,Female,Boots,Footwear,91,Maine,M,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Premium
+12633,68,Female,T-shirt,Clothing,18,Maine,S,Yellow,Summer,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Standard
+12634,31,Male,T-shirt,Clothing,55,Minnesota,L,Pink,Spring,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Standard
+12635,64,Male,Boots,Footwear,85,Georgia,L,Black,Spring,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Premium
+12636,63,Male,Jacket,Outerwear,51,New Mexico,S,Olive,Fall,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12637,38,Male,Boots,Footwear,66,Wisconsin,L,Brown,Spring,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12638,51,Male,Boots,Footwear,72,Kansas,M,Red,Fall,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Premium
+12639,34,Female,Jacket,Outerwear,59,Virginia,M,Pink,Summer,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12640,68,Female,Sweater,Clothing,101,Maine,M,Yellow,Winter,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Premium
+12641,68,Female,Boots,Footwear,86,Maine,S,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Standard
+12642,22,Female,Jacket,Outerwear,60,Montana,M,Brown,Fall,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Standard
+12643,29,Male,Jacket,Outerwear,85,Maine,XL,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Standard
+12644,41,Male,Sweater,Clothing,46,Connecticut,M,White,Summer,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
+12645,34,Female,T-shirt,Clothing,12,Virginia,S,Pink,Summer,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12646,41,Male,T-shirt,Clothing,75,Connecticut,XL,White,Winter,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Premium
+12647,38,Male,Boots,Footwear,68,Wisconsin,L,Brown,Winter,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12648,27,Male,Jacket,Outerwear,93,North Carolina,M,Pink,Summer,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Premium
+12649,38,Male,Boots,Footwear,29,Wisconsin,L,Brown,Summer,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12650,64,Male,Sweater,Clothing,37,Georgia,M,Black,Fall,4.7,No,Venmo,Next Day Air,Yes,No,37,Bank Transfer,Fortnightly,Standard
+12651,22,Female,Jacket,Outerwear,60,Montana,S,Brown,Spring,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Standard
+12652,38,Male,Jacket,Outerwear,62,Wisconsin,S,Brown,Fall,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Standard
+12653,18,Male,T-shirt,Clothing,12,New Hampshire,L,Pink,Fall,2.6,No,Debit Card,Free Shipping,Yes,No,34,Debit Card,Quarterly,Standard
+12654,27,Male,Boots,Footwear,71,North Carolina,M,Pink,Fall,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Standard
+12655,68,Female,Jacket,Outerwear,80,Maine,M,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Standard
+12656,48,Male,T-shirt,Clothing,27,Wisconsin,S,Maroon,Summer,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12657,48,Male,Sweater,Clothing,33,Wisconsin,S,Maroon,Winter,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12658,51,Male,T-shirt,Clothing,48,Kansas,S,Red,Spring,4.4,Yes,Debit Card,Store Pickup,No,Yes,46,Credit Card,Weekly,Premium
+12659,34,Female,Boots,Footwear,117,Virginia,M,Pink,Spring,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Premium
+12660,27,Male,Boots,Footwear,53,North Carolina,XL,Pink,Fall,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Standard
+12661,53,Male,T-shirt,Clothing,55,New Jersey,S,Blue,Spring,4.1,Yes,Bank Transfer,Standard,No,Yes,31,PayPal,Monthly,Standard
+12662,51,Male,Sweater,Clothing,33,South Dakota,M,Green,Fall,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Standard
+12663,22,Female,Jacket,Outerwear,78,Montana,M,Brown,Winter,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Premium
+12664,60,Female,Jacket,Outerwear,66,Pennsylvania,M,White,Spring,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12665,63,Male,Sweater,Clothing,51,New Mexico,M,Olive,Spring,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12666,18,Male,Boots,Footwear,65,New Hampshire,S,Pink,Spring,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12667,27,Male,Jacket,Outerwear,62,North Carolina,L,Pink,Winter,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12668,60,Female,Sweater,Clothing,38,Pennsylvania,M,White,Winter,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12669,60,Female,T-shirt,Clothing,18,Pennsylvania,XL,White,Fall,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12670,63,Male,Sweater,Clothing,78,New Mexico,XL,Olive,Fall,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Premium
+12671,20,Male,Boots,Footwear,82,Minnesota,L,Peach,Summer,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Standard
+12672,64,Male,Jacket,Outerwear,37,Georgia,M,Black,Summer,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12673,34,Female,Jacket,Outerwear,64,Virginia,XL,Pink,Spring,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Premium
+12674,48,Male,Sweater,Clothing,45,Wisconsin,L,Maroon,Fall,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12675,31,Male,Jacket,Outerwear,85,Minnesota,L,Pink,Spring,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Premium
+12676,54,Male,Jacket,Outerwear,68,Maryland,S,Red,Fall,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Standard
+12677,41,Male,Boots,Footwear,90,Connecticut,XL,White,Spring,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Premium
+12678,48,Male,Sweater,Clothing,61,Wisconsin,S,Maroon,Spring,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Premium
+12679,69,Male,Jacket,Outerwear,48,Ohio,L,Violet,Spring,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12680,27,Male,Boots,Footwear,67,North Carolina,M,Pink,Summer,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12681,34,Female,Boots,Footwear,85,Virginia,L,Pink,Fall,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12682,29,Male,T-shirt,Clothing,25,Maine,XL,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Standard
+12683,54,Male,T-shirt,Clothing,94,Maryland,M,Red,Summer,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Premium
+12684,60,Female,Boots,Footwear,41,Pennsylvania,M,White,Spring,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12685,51,Male,Sweater,Clothing,69,South Dakota,L,Green,Spring,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Premium
+12686,27,Male,Boots,Footwear,92,North Carolina,S,Pink,Winter,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12687,29,Male,Sweater,Clothing,55,Maine,L,Pink,Fall,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Standard
+12688,51,Male,T-shirt,Clothing,71,South Dakota,S,Green,Winter,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Premium
+12689,68,Female,Sweater,Clothing,40,Maine,L,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12690,20,Male,T-shirt,Clothing,35,Minnesota,XL,Peach,Fall,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Standard
+12691,54,Male,Jacket,Outerwear,97,Maryland,S,Red,Spring,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Premium
+12692,27,Male,Jacket,Outerwear,90,North Carolina,S,Pink,Winter,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Premium
+12693,60,Female,T-shirt,Clothing,34,Pennsylvania,XL,White,Winter,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12694,64,Female,Boots,Footwear,75,New Mexico,XL,Indigo,Winter,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Premium
+12695,29,Male,T-shirt,Clothing,27,Maine,M,Pink,Summer,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Standard
+12696,51,Male,Jacket,Outerwear,69,South Dakota,XL,Green,Spring,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12697,34,Female,Sweater,Clothing,47,Virginia,S,Pink,Winter,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Standard
+12698,68,Female,T-shirt,Clothing,42,Maine,S,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12699,54,Male,T-shirt,Clothing,40,Maryland,S,Red,Spring,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Standard
+12700,64,Female,Boots,Footwear,67,New Mexico,L,Indigo,Fall,2.6,No,Cash,Express,Yes,No,31,PayPal,Annually,Standard
+12701,60,Female,Jacket,Outerwear,90,Pennsylvania,M,White,Summer,3.2,No,Bank Transfer,Store Pickup,Yes,No,26,Cash,Every 3 Months,Standard
+12702,64,Male,T-shirt,Clothing,65,Georgia,L,Black,Fall,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Premium
+12703,27,Male,Boots,Footwear,69,North Carolina,XL,Pink,Fall,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Standard
+12704,54,Male,Jacket,Outerwear,74,Maryland,M,Red,Spring,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Standard
+12705,20,Male,Boots,Footwear,82,Minnesota,S,Peach,Summer,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Standard
+12706,64,Female,Sweater,Clothing,18,New Mexico,S,Indigo,Summer,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Standard
+12707,20,Male,Sweater,Clothing,57,Minnesota,S,Peach,Summer,3.5,No,Credit Card,Standard,No,No,40,PayPal,Weekly,Standard
+12708,31,Male,T-shirt,Clothing,33,Minnesota,M,Pink,Spring,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Standard
+12709,22,Female,Jacket,Outerwear,66,Montana,S,Brown,Fall,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Standard
+12710,18,Male,Sweater,Clothing,47,New Hampshire,M,Pink,Fall,2.6,No,Debit Card,Free Shipping,Yes,No,34,Debit Card,Quarterly,Standard
+12711,27,Male,Boots,Footwear,81,North Carolina,S,Pink,Winter,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12712,22,Female,T-shirt,Clothing,34,Montana,M,Brown,Fall,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Standard
+12713,69,Male,Jacket,Outerwear,57,Ohio,S,Violet,Fall,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12714,20,Male,Boots,Footwear,62,Minnesota,L,Peach,Winter,3.5,No,Credit Card,Standard,No,No,40,PayPal,Weekly,Standard
+12715,53,Male,Sweater,Clothing,65,New Jersey,S,Blue,Winter,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12716,34,Female,Jacket,Outerwear,59,Virginia,S,Pink,Spring,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12717,51,Male,Jacket,Outerwear,71,South Dakota,M,Green,Summer,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Premium
+12718,38,Male,Boots,Footwear,78,Wisconsin,M,Brown,Winter,4.0,No,PayPal,Express,Yes,No,48,Credit Card,Bi-Weekly,Standard
+12719,34,Female,Boots,Footwear,66,Virginia,XL,Pink,Summer,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12720,69,Male,Sweater,Clothing,27,Ohio,XL,Violet,Spring,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12721,41,Male,Jacket,Outerwear,46,Connecticut,L,White,Spring,3.7,Yes,Venmo,Next Day Air,Yes,Yes,41,Debit Card,Monthly,Standard
+12722,51,Male,Jacket,Outerwear,72,South Dakota,L,Green,Spring,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12723,48,Male,Sweater,Clothing,28,Wisconsin,S,Maroon,Summer,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12724,53,Male,Jacket,Outerwear,44,New Jersey,XL,Blue,Spring,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12725,68,Female,Boots,Footwear,69,Maine,S,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Standard
+12726,51,Male,T-shirt,Clothing,49,South Dakota,S,Green,Spring,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Premium
+12727,22,Female,Jacket,Outerwear,85,Montana,S,Brown,Spring,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Premium
+12728,69,Male,Sweater,Clothing,52,Ohio,S,Violet,Summer,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12729,31,Male,T-shirt,Clothing,58,Minnesota,M,Pink,Winter,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Premium
+12730,29,Male,Sweater,Clothing,51,Maine,S,Pink,Spring,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Standard
+12731,34,Female,T-shirt,Clothing,56,Virginia,M,Pink,Fall,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12732,60,Female,T-shirt,Clothing,12,Pennsylvania,M,White,Spring,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12733,64,Female,T-shirt,Clothing,36,New Mexico,XL,Indigo,Fall,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Premium
+12734,54,Male,T-shirt,Clothing,33,Maryland,M,Red,Winter,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Standard
+12735,64,Male,T-shirt,Clothing,28,Georgia,S,Black,Summer,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12736,51,Male,Boots,Footwear,113,Kansas,S,Red,Spring,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Standard
+12737,18,Male,Boots,Footwear,68,New Hampshire,M,Pink,Summer,2.6,No,Debit Card,Free Shipping,No,No,34,Debit Card,Quarterly,Standard
+12738,48,Male,Jacket,Outerwear,79,Wisconsin,M,Maroon,Spring,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12739,51,Male,Boots,Footwear,69,Kansas,XL,Red,Fall,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Standard
+12740,22,Female,Jacket,Outerwear,57,Montana,M,Brown,Fall,4.3,No,PayPal,Free Shipping,Yes,No,35,Cash,Annually,Premium
+12741,29,Male,Boots,Footwear,93,Maine,L,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,No,No,21,Cash,Quarterly,Premium
+12742,51,Male,Boots,Footwear,61,South Dakota,M,Green,Summer,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12743,51,Male,Jacket,Outerwear,77,Kansas,M,Red,Winter,4.4,Yes,Debit Card,Store Pickup,No,Yes,46,Credit Card,Weekly,Premium
+12744,34,Female,Boots,Footwear,73,Virginia,XL,Pink,Spring,5.0,No,Cash,Express,Yes,No,5,Credit Card,Weekly,Standard
+12745,22,Female,Sweater,Clothing,94,Montana,S,Brown,Spring,4.3,No,PayPal,Free Shipping,No,No,35,Cash,Annually,Premium
+12746,64,Male,T-shirt,Clothing,36,Georgia,XL,Black,Winter,4.7,No,Venmo,Next Day Air,No,No,37,Bank Transfer,Fortnightly,Standard
+12747,51,Male,T-shirt,Clothing,58,South Dakota,M,Green,Winter,3.3,Yes,Cash,Store Pickup,No,Yes,13,Debit Card,Fortnightly,Standard
+12748,63,Male,Sweater,Clothing,44,New Mexico,XL,Olive,Spring,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12749,20,Male,Jacket,Outerwear,41,Minnesota,XL,Peach,Summer,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Standard
+12750,63,Male,T-shirt,Clothing,46,New Mexico,M,Olive,Spring,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12751,60,Female,T-shirt,Clothing,30,Pennsylvania,S,White,Fall,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12752,38,Male,T-shirt,Clothing,51,Wisconsin,XL,Brown,Winter,4.0,No,PayPal,Express,No,No,48,Credit Card,Bi-Weekly,Premium
+12753,27,Male,Boots,Footwear,94,North Carolina,L,Pink,Spring,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Premium
+12754,51,Male,T-shirt,Clothing,58,Kansas,S,Red,Summer,4.4,Yes,Debit Card,Store Pickup,No,Yes,46,Credit Card,Weekly,Premium
+12755,60,Female,Jacket,Outerwear,91,Pennsylvania,L,White,Spring,3.2,No,Bank Transfer,Store Pickup,Yes,No,26,Cash,Every 3 Months,Premium
+12756,20,Male,Sweater,Clothing,30,Minnesota,L,Peach,Spring,3.5,No,Credit Card,Standard,Yes,No,40,PayPal,Weekly,Standard
+12757,41,Male,Boots,Footwear,63,Connecticut,XL,White,Winter,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
+12758,53,Male,T-shirt,Clothing,36,New Jersey,XL,Blue,Spring,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12759,68,Female,Boots,Footwear,96,Maine,L,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Premium
+12760,31,Male,T-shirt,Clothing,24,Minnesota,S,Pink,Spring,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Standard
+12761,27,Male,Boots,Footwear,82,North Carolina,S,Pink,Spring,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12762,68,Female,Jacket,Outerwear,64,Maine,L,Yellow,Summer,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Standard
+12763,63,Male,Boots,Footwear,94,New Mexico,S,Olive,Fall,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Premium
+12764,51,Male,Boots,Footwear,55,Kansas,L,Red,Winter,4.4,Yes,Debit Card,Store Pickup,No,Yes,46,Credit Card,Weekly,Standard
+12765,63,Male,T-shirt,Clothing,13,New Mexico,L,Olive,Spring,4.6,No,Debit Card,Free Shipping,No,Yes,47,Debit Card,Fortnightly,Standard
+12766,27,Male,Sweater,Clothing,57,North Carolina,XL,Pink,Spring,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Standard
+12767,63,Male,T-shirt,Clothing,26,New Mexico,M,Olive,Spring,4.6,No,Debit Card,Free Shipping,Yes,Yes,47,Debit Card,Fortnightly,Standard
+12768,48,Male,Boots,Footwear,52,Wisconsin,XL,Maroon,Fall,3.7,No,Venmo,Free Shipping,Yes,No,47,PayPal,Monthly,Standard
+12769,60,Female,Jacket,Outerwear,61,Pennsylvania,M,White,Spring,3.2,No,Bank Transfer,Store Pickup,No,No,26,Cash,Every 3 Months,Standard
+12770,68,Female,T-shirt,Clothing,20,Maine,M,Yellow,Winter,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Standard
+12771,69,Male,Jacket,Outerwear,55,Ohio,M,Violet,Summer,2.5,No,PayPal,Store Pickup,No,No,6,Debit Card,Bi-Weekly,Standard
+12772,31,Male,Sweater,Clothing,57,Minnesota,L,Pink,Winter,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Premium
+12773,41,Male,Boots,Footwear,73,Connecticut,L,White,Spring,3.7,Yes,Venmo,Next Day Air,Yes,Yes,41,Debit Card,Monthly,Standard
+12774,31,Male,Sweater,Clothing,76,Minnesota,S,Pink,Spring,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Premium
+12775,48,Male,Sweater,Clothing,84,Wisconsin,S,Maroon,Winter,3.7,No,Venmo,Free Shipping,No,No,47,PayPal,Monthly,Standard
+12776,54,Male,Boots,Footwear,64,Maryland,M,Red,Winter,5.0,No,Venmo,Express,No,No,41,Debit Card,Annually,Standard
+12777,41,Male,T-shirt,Clothing,72,Connecticut,M,White,Fall,3.7,Yes,Venmo,Next Day Air,Yes,Yes,41,Debit Card,Monthly,Premium
+12778,29,Male,Jacket,Outerwear,58,Maine,M,Pink,Winter,4.2,No,Bank Transfer,Free Shipping,Yes,No,21,Cash,Quarterly,Standard
+12779,51,Male,Jacket,Outerwear,80,South Dakota,XL,Green,Winter,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Standard
+12780,54,Male,Jacket,Outerwear,51,Maryland,XL,Red,Fall,5.0,No,Venmo,Express,Yes,No,41,Debit Card,Annually,Standard
+12781,64,Female,Boots,Footwear,77,New Mexico,XL,Indigo,Fall,2.6,No,Cash,Express,No,No,31,PayPal,Annually,Standard
+12782,27,Male,Boots,Footwear,90,North Carolina,L,Pink,Summer,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Premium
+12783,31,Male,T-shirt,Clothing,39,Minnesota,L,Pink,Spring,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Standard
+12784,31,Male,Boots,Footwear,78,Minnesota,M,Pink,Summer,3.8,Yes,Cash,Express,Yes,Yes,9,PayPal,Monthly,Standard
+12785,27,Male,Jacket,Outerwear,70,North Carolina,S,Pink,Fall,3.2,Yes,Bank Transfer,2-Day Shipping,Yes,Yes,48,PayPal,Monthly,Standard
+12786,69,Male,Boots,Footwear,90,Ohio,S,Violet,Spring,2.5,No,PayPal,Store Pickup,Yes,No,6,Debit Card,Bi-Weekly,Premium
+12787,69,Male,Sweater,Clothing,49,Ohio,M,Violet,Spring,2.5,No,PayPal,Store Pickup,Yes,No,6,Debit Card,Bi-Weekly,Standard
+12788,68,Female,Jacket,Outerwear,100,Maine,M,Yellow,Fall,4.9,No,PayPal,2-Day Shipping,No,No,42,Venmo,Monthly,Premium
+12789,53,Male,Sweater,Clothing,63,New Jersey,XL,Blue,Summer,4.1,Yes,Bank Transfer,Standard,Yes,Yes,31,PayPal,Monthly,Standard
+12790,60,Female,Boots,Footwear,98,Pennsylvania,S,White,Summer,3.2,No,Bank Transfer,Store Pickup,Yes,No,26,Cash,Every 3 Months,Premium
+12791,31,Male,Sweater,Clothing,39,Minnesota,S,Pink,Summer,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Standard
+12792,68,Female,Sweater,Clothing,39,Maine,XL,Yellow,Spring,4.9,No,PayPal,2-Day Shipping,Yes,No,42,Venmo,Monthly,Standard
+12793,31,Male,Boots,Footwear,58,Minnesota,M,Pink,Fall,3.8,Yes,Cash,Express,No,Yes,9,PayPal,Monthly,Premium
+12794,34,Female,Boots,Footwear,95,Virginia,S,Pink,Summer,5.0,No,Cash,Express,No,No,5,Credit Card,Weekly,Premium
+12795,69,Male,Jacket,Outerwear,79,Ohio,M,Violet,Winter,2.5,No,PayPal,Store Pickup,Yes,No,6,Debit Card,Bi-Weekly,Premium
+12796,51,Male,Boots,Footwear,86,South Dakota,M,Green,Winter,3.3,Yes,Cash,Store Pickup,Yes,Yes,13,Debit Card,Fortnightly,Premium
+12797,69,Male,Boots,Footwear,112,Ohio,L,Violet,Summer,2.5,No,PayPal,Store Pickup,Yes,No,6,Debit Card,Bi-Weekly,Premium
+12798,51,Male,T-shirt,Clothing,12,Kansas,S,Red,Winter,4.4,Yes,Debit Card,Store Pickup,Yes,Yes,46,Credit Card,Weekly,Standard
+12799,27,Male,Sweater,Clothing,68,North Carolina,XL,Pink,Winter,3.2,Yes,Bank Transfer,2-Day Shipping,No,Yes,48,PayPal,Monthly,Premium
+12800,41,Male,T-shirt,Clothing,67,Connecticut,S,White,Winter,3.7,Yes,Venmo,Next Day Air,No,Yes,41,Debit Card,Monthly,Standard
