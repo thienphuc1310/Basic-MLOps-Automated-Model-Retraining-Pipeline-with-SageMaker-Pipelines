@@ -10,15 +10,24 @@ def lambda_handler(event, context):
     bucket = event["detail"]["bucket"]["name"]
     key = event["detail"]["object"]["key"]
 
-    if bucket != BUCKET_NAME or not key.startswith("raw-data/") or not key.endswith(".csv"):
+    if bucket != BUCKET_NAME or not key.endswith(".csv"):
+        return {"status": "ignored"}
+
+    if key.startswith("raw-data/"):
+        pipeline_name = "BasicMLOpsPipeline"
+        input_prefix = "raw-data/"
+    elif key.startswith("raw_data/advanced/"):
+        pipeline_name = "AdvancedMLOpsPipeline"
+        input_prefix = "raw_data/advanced/"
+    else:
         return {"status": "ignored"}
 
     response = sm.start_pipeline_execution(
-        PipelineName="BasicMLOpsPipeline",
+        PipelineName=pipeline_name,
         PipelineParameters=[
             {
                 "Name": "InputData",
-                "Value": f"s3://{bucket}/raw-data/"
+                "Value": f"s3://{bucket}/{input_prefix}"
             }
         ],
         ClientRequestToken=event["id"]
