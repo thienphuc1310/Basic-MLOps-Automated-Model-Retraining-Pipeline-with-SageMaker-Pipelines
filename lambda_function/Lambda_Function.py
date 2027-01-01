@@ -13,12 +13,12 @@ def lambda_handler(event, context):
     if bucket != BUCKET_NAME or not key.endswith(".csv"):
         return {"status": "ignored"}
 
-    if key.startswith("raw-data/"):
+    if key.startswith("raw-data/advanced/"):
+        pipeline_name = "AdvancedMLOpsPipeline"
+        input_prefix = "raw-data/advanced/"
+    elif key.startswith("raw-data/"):
         pipeline_name = "BasicMLOpsPipeline"
         input_prefix = "raw-data/"
-    elif key.startswith("raw_data/advanced/"):
-        pipeline_name = "AdvancedMLOpsPipeline"
-        input_prefix = "raw_data/advanced/"
     else:
         return {"status": "ignored"}
 
