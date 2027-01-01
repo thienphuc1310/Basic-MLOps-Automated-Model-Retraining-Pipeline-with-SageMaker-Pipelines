@@ -41,7 +41,7 @@
 | | | **Tổng tuần 3** | **6,5** | |
 
 
-## Tuần 4 (26–31/12/2026) – Rà soát, xác minh và hoàn thiện tài liệu
+## Tuần 4 (26–31/12/2026; bổ sung ngày 01/01/2027) – Rà soát, xác minh và hoàn thiện tài liệu
 
 
 | STT | Ngày thực hiện / đối chiếu | Công việc | Số giờ thực tế | Kết quả / minh chứng | Commit tuần 4 |
@@ -51,7 +51,7 @@
 | 3 | 31/12/2026 | Kiểm tra Version 1/2 từ CSV và evaluation.json của Model Registry | 0,5 | Hai model package Completed, PendingManualApproval; kiểm tra JSON từ S3 và 585 bản ghi test | [210c56c](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/210c56cfc81c4e0ace811996ad4a1d4ef73c712a) |
 | 4 | 31/12/2026 | Đối chiếu MSE, RMSE, MAE, R² và thống nhất số liệu báo cáo | 1 | MSE giảm 6,818462 (1,1994%); RMSE giảm 0,6015%; MAE giảm 0,2846%; R² vẫn âm | [08256c9](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/08256c9580d313b2202c3c83c88263594de4f7f1), [210c56c](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/210c56cfc81c4e0ace811996ad4a1d4ef73c712a) |
 | 5 | 31/12/2026 | Tổng hợp tài liệu kỹ thuật, minh chứng, cập nhật Worklog và chuẩn bị giải thích | 1 | Tài liệu và ảnh đã commit; Worklog đã commit, chưa xác nhận hoàn tất demo | [08256c9](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/08256c9580d313b2202c3c83c88263594de4f7f1), [210c56c](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/210c56cfc81c4e0ace811996ad4a1d4ef73c712a), [e9003c4](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/e9003c48963ed1c72e283f08ced53e3143000f1e), [1f309f4](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/1f309f4e7ade8e8201e5b5c7019c15d2d3b3fa64) |
-| | | **Tổng giờ thực tế tuần 4** | **4,5** | | |
+| | | **Tổng giờ thực tế phần rà soát ban đầu** | **4,5** | | |
 
 ### Kết quả đối chiếu trên AWS
 
@@ -59,9 +59,23 @@ Kiểm tra ngày 31/12/2026, lúc 15:13:23 UTC (22:13:23 giờ Việt Nam), Regi
 
 MSE từ 568,481259 xuống 561,662797, giảm 1,20% khi làm tròn. Version 2 có RMSE 23,699426 và MAE 20,737226. R² là -0,001021, cho thấy chất lượng dự đoán vẫn hạn chế dù có cải thiện so với Version 1.
 
+### Bổ sung Advanced – ngày 01/01/2027 (sau khoảng tuần 4 ban đầu)
+
+Phần triển khai và kiểm thử AWS Advanced do Phạm Thiên Phúc thực hiện trên tài khoản 177641718542. Lưu Tuấn Thành rà soát, đối chiếu mã nguồn/dữ liệu và minh chứng nhóm, tổng hợp báo cáo và liên kết repo với hỗ trợ ChatGPT. Không tính thời gian Phúc chạy AWS hoặc thời gian AI tự động thao tác vào số giờ cá nhân. Các giờ phân bổ dưới đây là đề xuất, chưa xác nhận thực tế.
+
+| STT | Ngày thực hiện / đối chiếu | Công việc | Giờ tham khảo | Số giờ thực tế | Kết quả / minh chứng | Commit |
+|---:|---|---|---:|---|---|---|
+| 6 | 01/01/2027 | Nghiên cứu và rà soát phương pháp bổ sung Product Tier | 0,5 | Chưa xác nhận | Đối chiếu đặc trưng Standard/Premium, mục đích sử dụng trong bộ dữ liệu giả lập (mục 1–2 báo cáo Advanced). | [aae63d7](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/aae63d79604b8eda6ee0cfe13c3ff753d40e805d), [3069c63](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/3069c63cfcc567c5c211653be1680ffef5d39ce3) |
+| 7 | 01/01/2027 | Kiểm tra mã nguồn tiền xử lý, đánh giá và định nghĩa Pipeline Advanced | 0,5 | Chưa xác nhận | Rà soát preprocess_advanced.py, evaluate.py và JSON; nhóm mô hình riêng, RMSE ≤ 25 USD (mục 2–4). | [3069c63](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/3069c63cfcc567c5c211653be1680ffef5d39ce3), [a8f3050](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/a8f30500b2863274d2f2d4f8ac11269721739eb9), [0bf13d2](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/0bf13d20b49e7744e11f6248fa791c2fb92f19a2) |
+| 8 | 01/01/2027 | Rà soát EventBridge, Lambda và phân tách dữ liệu Basic–Advanced | 0,5 | Chưa xác nhận | Đối chiếu prefix raw-data/advanced/ và kiểm tra loại trừ Advanced trong Basic; mã Lambda và preprocess Basic do Phúc commit, Thành tổng hợp minh chứng (mục 5–7). | [9490a4b](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/9490a4b18e201bd2cad8540a13e24d47bd7dcda0), [05781c6](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/05781c60211bfcc4c137ae77a8101433aef32fc7), [23c49c1](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/23c49c1e38ea006a0c0716d8e75f7567564d81bc), [4361bca](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/4361bca87182f9051c50bc6e01e3a779e66a8150), [1ba0a92](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/1ba0a922ad462e6b5494e3e64c27b6403c3b9d48) |
+| 9 | 01/01/2027 | Kiểm tra bộ dữ liệu V4 và tập test Advanced | 0,5 | Chưa xác nhận | 800 bản ghi huấn luyện/kiểm định, 200 test; cùng schema 20 cột, không trùng ID giữa hai tập (mục 1, 8). | [aae63d7](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/aae63d79604b8eda6ee0cfe13c3ff753d40e805d), [930fbe3](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/930fbe34a133291ebef7c0bbd4f8ab9d34baafd5) |
+| 10 | 01/01/2027 | Tổng hợp mã nguồn, dữ liệu, ảnh minh chứng và liên kết GitHub | 0,5 | Chưa xác nhận | Đối chiếu log CloudWatch execution fviys1l41oh1; năm bước Succeeded, Condition True theo ảnh của Phúc (mục 1–10); tổng hợp với hỗ trợ AI. | [Báo cáo và danh sách 13 link commit](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/blob/main/week4/advanced_pipeline_report.md); [930fbe3](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/930fbe34a133291ebef7c0bbd4f8ab9d34baafd5), [5b4618d](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/5b4618d39261e723b8bd598f5b3f11daf480feaa), [18eae0a](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/18eae0aa21c57bfd1bc00c2070ce911dbb71ab35) |
+| 11 | 01/01/2027 | Phân tích kết quả Advanced, tham chiếu V3 và hoàn thiện báo cáo | 0,5 | Chưa xác nhận | RMSE 14,790388 so với baseline 21,570504, giảm khoảng 31,4%; hai tập test Advanced và V3 khác nhau, không kết luận cải thiện trực tiếp (mục 11). | [76c69e2](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/76c69e28dfe699897d6990416487c0d094e10d1a), [8c0a146](https://github.com/thienphuc1310/Basic-MLOps-Automated-Model-Retraining-Pipeline-with-SageMaker-Pipelines/commit/8c0a1465e399d90ba1a321d18d5fed829ad86a64) |
+| | | **Tổng phần Advanced** | **3** | **Chưa xác nhận** | | |
+
 ### Khai báo sử dụng AI
 
-Sử dụng ChatGPT hỗ trợ rà soát mã nguồn, chuẩn bị script kiểm tra, giải thích chỉ số đánh giá, xây dựng hàm Lambda và soạn tài liệu, Worklog. Sinh viên thực hiện các lệnh kiểm tra trên AWS Learner Lab, đối chiếu kết quả và commit minh chứng. Phần kiểm tra cục bộ không thay thế kiểm thử tích hợp thực tế.
+Sử dụng ChatGPT hỗ trợ rà soát mã nguồn, chuẩn bị script kiểm tra, giải thích chỉ số đánh giá, xây dựng hàm Lambda và soạn tài liệu, Worklog. Sinh viên thực hiện các lệnh kiểm tra trên AWS Learner Lab, đối chiếu kết quả và commit minh chứng. Phần kiểm tra cục bộ không thay thế kiểm thử tích hợp thực tế. Đối với Advanced, AI hỗ trợ đối chiếu các file, tổng hợp báo cáo và thao tác commit GitHub; minh chứng AWS do Phúc cung cấp.
 
 
 
@@ -72,6 +86,9 @@ Sử dụng ChatGPT hỗ trợ rà soát mã nguồn, chuẩn bị script kiểm
 | Tuần 1 | 8 |
 | Tuần 2 | 10 |
 | Tuần 3 | 6,5 |
-| Tuần 4 | 4,5 |
-| **Tổng cả 4 tuần** | **29** |
+| Tuần 4 – rà soát ban đầu | 4,5 |
+| Tuần 4 – bổ sung Advanced ngày 01/01 | Chưa xác nhận (tham khảo 3) |
+| **Tổng số giờ đã xác nhận** | **29** |
+
+Nếu sinh viên xác nhận phần Advanced là 3 giờ thực tế thì tổng tuần 4 là 7,5 giờ và tổng cộng 32 giờ. Không cộng phần chưa xác nhận vào tổng thực tế.
 
